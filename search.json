@@ -1,30 +1,93 @@
 [
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
+    "objectID": "tutorials.html",
+    "href": "tutorials.html",
+    "title": "Tutorials",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+    "text": "Practical guides and tutorials on computational methods, scientific software, and research workflows.\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Scientific Insights",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nDec 19, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nDec 16, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+    "text": "Research lines and ongoing scientific projects."
+  },
+  {
+    "objectID": "research.html#research-areas",
+    "href": "research.html#research-areas",
+    "title": "Research",
+    "section": "",
+    "text": "Research lines and ongoing scientific projects."
+  },
+  {
+    "objectID": "research.html#related-publications",
+    "href": "research.html#related-publications",
+    "title": "Research",
+    "section": "Related Publications",
+    "text": "Related Publications\n\n\n\n\n\n\n\n\n\n\nTest Publication\n\n\n\n\n\n\n\n\n\n\nDec 19, 2026\n\n\nFlavio F. Contreras-Torres\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "perspectives.html",
+    "href": "perspectives.html",
+    "title": "Perspectives",
+    "section": "",
+    "text": "Essays and reflections on science, its foundations, practice, and implications.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTest Publication\n\n\n\n\n\n\n\n\n\n\nDec 19, 2026\n\n\nFlavio F. Contreras-Torres\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this blog"
+    "text": "Science in Perspective is an independent space where research, scientific software and reflection meet. It publishes accounts of ongoing research, the tools built along the way, and essays on how science works and what it means."
   },
   {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
+    "objectID": "about.html#about-science-in-perspective",
+    "href": "about.html#about-science-in-perspective",
+    "title": "About",
     "section": "",
-    "text": "This is a post with executable code."
+    "text": "Science in Perspective is an independent space where research, scientific software and reflection meet. It publishes accounts of ongoing research, the tools built along the way, and essays on how science works and what it means."
+  },
+  {
+    "objectID": "about.html#about-the-author",
+    "href": "about.html#about-the-author",
+    "title": "About",
+    "section": "About the Author",
+    "text": "About the Author\nFlavio F. Contreras-Torres Research Professor\nComputational medicinal chemistry researcher (SNII-2) and editorial board member of Biophysica. My work focuses on bioactivity chemical spaces, therapeutic target prioritization and scientific software.\nORCID Â· Google Scholar Â· Profile"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Research, software and reflections on science",
+    "section": "",
+    "text": "Test Publication\n\n\n\nResearch\n\nPerspectives\n\n\n\n\n\n\n\n\n\n\n\nDec 19, 2026\n\n\nFlavio F. Contreras-Torres\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/perspectives/test-listing/index.html",
+    "href": "posts/perspectives/test-listing/index.html",
+    "title": "Test Publication",
+    "section": "",
+    "text": "Temporary publication for testing category-based listings."
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Software",
+    "section": "",
+    "text": "Scientific software development and computational tools."
+  },
+  {
+    "objectID": "software.html#scientific-software",
+    "href": "software.html#scientific-software",
+    "title": "Software",
+    "section": "",
+    "text": "Scientific software development and computational tools."
+  },
+  {
+    "objectID": "software.html#related-publications",
+    "href": "software.html#related-publications",
+    "title": "Software",
+    "section": "Related Publications",
+    "text": "Related Publications\n\n\n\n\nNo matching items"
   }
 ]

@@ -1,9 +1,28 @@
 [
   {
+    "listing": "/tutorials.html",
+    "items": []
+  },
+  {
+    "listing": "/research.html",
+    "items": [
+      "/posts/perspectives/test-listing/index.html"
+    ]
+  },
+  {
+    "listing": "/perspectives.html",
+    "items": [
+      "/posts/perspectives/test-listing/index.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
-      "/posts/post-with-code/index.html",
-      "/posts/welcome/index.html"
+      "/posts/perspectives/test-listing/index.html"
     ]
+  },
+  {
+    "listing": "/software.html",
+    "items": []
   }
 ]

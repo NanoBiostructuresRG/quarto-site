@@ -5,54 +5,31 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Scientific Insights</title>
+<title>Science in Perspective</title>
 <link>https://nanobiostructuresrg.github.io/quarto-site/</link>
 <atom:link href="https://nanobiostructuresrg.github.io/quarto-site/index.xml" rel="self" type="application/rss+xml"/>
-<description>A blog built with Quarto</description>
+<description>An independent space for scientific knowledge, computational research, and intellectual reflection.</description>
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Sat, 19 Dec 2026 06:00:00 GMT</lastBuildDate>
 <item>
-  <title>Post With Code</title>
-  <dc:creator>Harlow Malloc</dc:creator>
-  <link>https://nanobiostructuresrg.github.io/quarto-site/posts/post-with-code/</link>
+  <title>Test Publication</title>
+  <dc:creator>Flavio F. Contreras-Torres</dc:creator>
+  <link>https://nanobiostructuresrg.github.io/quarto-site/posts/perspectives/test-listing/</link>
   <description><![CDATA[ 
 
 
 
 
 
-<p>This is a post with executable code.</p>
+<p>Temporary publication for testing category-based listings.</p>
 
 
 
  ]]></description>
-  <category>news</category>
-  <category>code</category>
-  <category>analysis</category>
-  <guid>https://nanobiostructuresrg.github.io/quarto-site/posts/post-with-code/</guid>
+  <category>Research</category>
+  <category>Perspectives</category>
+  <guid>https://nanobiostructuresrg.github.io/quarto-site/posts/perspectives/test-listing/</guid>
   <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
-  <media:content url="https://nanobiostructuresrg.github.io/quarto-site/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
-</item>
-<item>
-  <title>Welcome To My Blog</title>
-  <dc:creator>Tristan O&#39;Malley</dc:creator>
-  <link>https://nanobiostructuresrg.github.io/quarto-site/posts/welcome/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>This is the first post in a Quarto blog. Welcome!</p>
-<p><img src="https://nanobiostructuresrg.github.io/quarto-site/posts/welcome/thumbnail.jpg" class="img-fluid"></p>
-<p>Since this post doesn’t specify an explicit <code>image</code>, the first image in the post will be used in the listing page of posts.</p>
-
-
-
- ]]></description>
-  <category>news</category>
-  <guid>https://nanobiostructuresrg.github.io/quarto-site/posts/welcome/</guid>
-  <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
