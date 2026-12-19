@@ -1,0 +1,37 @@
+// Science in Perspective
+// Dark theme
+
+/*-- scss:defaults --*/
+
+// Color palette
+$carbon:    #1E2023;
+$slate:     #4A5058;
+$mint:      #5EE6A8;
+$graphite:  #2C2F34;
+$silver:    #BEC3C9;
+$porcelain: #F5F5F7;
+
+// Semantic colors
+$primary:   $mint;
+$secondary: $silver;
+
+// Page
+$body-bg:    $carbon;
+$body-color: $porcelain;
+
+// Links
+$link-color:       $mint;
+$link-hover-color: $porcelain;
+
+// Navigation
+$navbar-bg:       $carbon;
+$navbar-fg:       $porcelain;
+$navbar-hl:       $mint;
+
+// Borders
+$border-color: rgba($porcelain, 0.12);
+
+// Typography
+$font-family-sans-serif: "Manrope", sans-serif;
+$font-family-monospace: "JetBrains Mono", monospace;
+$headings-font-family: $font-family-sans-serif;

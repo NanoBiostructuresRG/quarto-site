@@ -29,8 +29,19 @@ website:
 format:
   html:
     theme:
-      - cosmo
-      - brand
-    css: styles.css
-
+      light:
+        - cosmo
+        - assets/styles/theme-light.scss
+      dark:
+        - darkly
+        - assets/styles/theme-dark.scss
+    css:
+      - assets/styles/fonts.css
+      - assets/styles/typography.css
+      - assets/styles/layout.css
+      - assets/styles/icons.css
+      - styles.css
+    resources:
+      - assets/fonts/**/*.woff2
+      - assets/icons/phosphor/*.svg
 

@@ -1,0 +1,59 @@
+/* Science in Perspective */
+/* Phosphor Light iconography */
+
+:root {
+    --sip-icon-size: 20px;
+}
+
+/* GitHub */
+
+.navbar .bi-github::before {
+    content: "";
+    display: inline-block;
+    width: var(--sip-icon-size);
+    height: var(--sip-icon-size);
+    background-color: currentColor;
+    mask: url("../icons/phosphor/github-logo-light.svg")
+          center / contain no-repeat;
+    vertical-align: middle;
+}
+
+/* Mobile navigation */
+
+.navbar-toggler-icon {
+    width: 24px;
+    height: 24px;
+    background-image: none;
+    background-color: currentColor;
+    mask: url("../icons/phosphor/list-light.svg")
+          center / contain no-repeat;
+}
+
+/* Search */
+
+#quarto-search .aa-SubmitIcon {
+    background-color: currentColor;
+    mask: url("../icons/phosphor/magnifying-glass-light.svg")
+          center / contain no-repeat;
+}
+
+#quarto-search .aa-SubmitIcon path {
+    fill: transparent;
+}
+
+/* Color scheme toggle */
+
+.quarto-color-scheme-toggle .bi::before {
+    content: "";
+    display: inline-block;
+    width: var(--sip-icon-size);
+    height: var(--sip-icon-size);
+    background-color: currentColor;
+    mask: url("../icons/phosphor/moon-light.svg")
+          center / contain no-repeat;
+    vertical-align: middle;
+}
+
+body.quarto-dark .quarto-color-scheme-toggle .bi::before {
+    mask-image: url("../icons/phosphor/sun-light.svg");
+}

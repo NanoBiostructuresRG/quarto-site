@@ -1,0 +1,57 @@
+/* Science in Perspective */
+/* Navigation and header */
+
+.navbar {
+    min-height: 72px;
+    padding-block: 16px;
+    padding-inline: 24px;
+}
+
+.navbar > .container-fluid {
+    max-width: var(--sip-site-width);
+    margin-inline: auto;
+    padding-inline: 0;
+}
+
+/* Site identity */
+
+.navbar-brand {
+    margin-right: 32px;
+}
+
+/* Navigation */
+
+.navbar-nav {
+    align-items: center;
+    gap: 16px;
+}
+
+.navbar .nav-link {
+    position: relative;
+    padding-block: 8px;
+}
+
+/* Utility icons */
+
+.navbar .quarto-navbar-tools {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Responsive navigation */
+
+@media (max-width: 991.98px) {
+    .navbar {
+        padding-inline: 16px;
+    }
+
+    .navbar-brand {
+        margin-right: 16px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
