@@ -31,14 +31,15 @@ format:
     theme:
       light:
         - cosmo
-        - assets/styles/theme-light.scss
+        - assets/themes/theme-light.scss
       dark:
         - darkly
-        - assets/styles/theme-dark.scss
+        - assets/themes/theme-dark.scss
     css:
       - assets/styles/fonts.css
       - assets/styles/typography.css
       - assets/styles/layout.css
+      - assets/styles/navbar.css
       - assets/styles/icons.css
       - styles.css
     resources:
