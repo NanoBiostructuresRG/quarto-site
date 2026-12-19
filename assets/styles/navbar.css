@@ -56,6 +56,25 @@
     }
 }
 
+/* Utility icons in mobile menu */
+
+@media (max-width: 991.98px) {
+    .navbar .navbar-nav.ms-auto {
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        padding-left: 0.6rem;
+    }
+
+    .navbar .navbar-nav.ms-auto .nav-item.compact .nav-link {
+        padding-inline: 0;
+    }
+
+    .navbar .navbar-nav.ms-auto .nav-item.compact .nav-link .bi {
+        padding-right: 0;
+    }
+}
+
 /* Utility icon spacing (desktop) */
 
 @media (min-width: 992px) {

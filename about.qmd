@@ -10,8 +10,11 @@ Science in Perspective is an independent space where research, scientific softwa
 ## About the Author
 
 **Flavio F. Contreras-Torres**
-Research Professor
 
-Computational medicinal chemistry researcher (SNII-2) and editorial board member of *Biophysica*. My work focuses on bioactivity chemical spaces, therapeutic target prioritization and scientific software.
+Research Professor at Tecnologico de Monterrey and a member of the Institute for Obesity Research. 
+He leads the Nano & Biostructures Research Group. 
+He is a Level II member of Mexico’s National System of Researchers (SNII) under SECIHTI. 
+He serves on the Editorial Board of Biophysica (ISSN: 2673-4125). 
+Research interests: computational medicinal chemistry, chemical-space characterization, candidate prioritization, and scientific software development.
 
-[ORCID](https://orcid.org/TU-ORCID) Â· [Google Scholar](TU-ENLACE-SCHOLAR) Â· [Profile](https://flaviocontreras.link)
+[ORCID](https://orcid.org/TU-ORCID) · [Google Scholar](https://scholar.google.com/citations?user=vV2vSG8AAAAJ&hl=es&oi=sra) · [Profile](https://flaviocontreras.link)
