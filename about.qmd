@@ -1,19 +1,17 @@
 ---
 title: "About"
-image: profile.jpg
-about:
-  template: jolla
-  links:
-    - icon: bluesky
-      text: Bluesky
-      href: https://bsky.app/
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com
-    - icon: github
-      text: Github
-      href: https://github.com
-
+image: profile_FFContreras.jpg
 ---
 
-About this blog
+## About Science in Perspective
+
+Science in Perspective is an independent space where research, scientific software and reflection meet. It publishes accounts of ongoing research, the tools built along the way, and essays on how science works and what it means.
+
+## About the Author
+
+**Flavio F. Contreras-Torres**
+Research Professor
+
+Computational medicinal chemistry researcher (SNII-2) and editorial board member of *Biophysica*. My work focuses on bioactivity chemical spaces, therapeutic target prioritization and scientific software.
+
+[ORCID](https://orcid.org/TU-ORCID) Â· [Google Scholar](TU-ENLACE-SCHOLAR) Â· [Profile](https://flaviocontreras.link)

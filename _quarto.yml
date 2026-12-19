@@ -1,23 +1,36 @@
+
 project:
   type: website
 
 website:
-  description: "A blog built with Quarto"
-  site-url: https://nanobiostructuresrg.github.io/quarto-site/ # you must change this appropriately for RSS feeds to work properly
-  title: "Scientific Insights"
+  title: "Science in Perspective"
+  description: "An independent space for scientific knowledge, computational research, and intellectual reflection."
+  site-url: https://nanobiostructuresrg.github.io/quarto-site/
   navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: software.qmd
+        text: Software
+      - href: perspectives.qmd
+        text: Perspectives
+      - href: tutorials.qmd
+        text: Tutorials
+      - href: about.qmd
+        text: About
     right:
-      - about.qmd
       - icon: github
-        href: https://github.com/
+        href: https://github.com/NanoBiostructuresRG
       - icon: bluesky
-        href: https://bsky.app/
+        href: https://bsky.app/profile/flaviocontreras.link
+
 format:
   html:
     theme:
       - cosmo
       - brand
     css: styles.css
-
 
 

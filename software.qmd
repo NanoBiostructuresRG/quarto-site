@@ -1,0 +1,19 @@
+---
+title: "Software"
+listing:
+  id: related-posts
+  contents: posts
+  sort: "date desc"
+  type: default
+  include:
+    categories: Software
+---
+
+## Scientific Software
+
+Scientific software development and computational tools.
+
+## Related Publications
+
+::: {#related-posts}
+:::

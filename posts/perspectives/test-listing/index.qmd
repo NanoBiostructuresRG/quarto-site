@@ -1,0 +1,10 @@
+---
+title: "Test Publication"
+author: "Flavio F. Contreras-Torres"
+date: 2026-12-19
+categories:
+  - Research
+  - Perspectives
+---
+
+Temporary publication for testing category-based listings.

@@ -1,0 +1,13 @@
+---
+title: "Perspectives"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  include:
+    categories: Perspectives
+---
+
+Essays and reflections on science, its foundations, practice, and implications.
+
+
