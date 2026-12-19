@@ -56,14 +56,40 @@
     }
 }
 
-/* Utility icon spacing */
+/* Utility icon spacing (desktop) */
 
-.navbar-nav.navbar-nav-scroll.ms-auto {
-    gap: 16px;
-}
+@media (min-width: 992px) {
+    .navbar .navbar-nav.ms-auto {
+        gap: 16px;
+    }
 
-.navbar-nav.ms-auto .nav-link {
-    padding-inline: 0;
+    .navbar .navbar-nav.ms-auto .nav-item.compact .nav-link {
+        padding-inline: 0;
+    }
+
+    .navbar .navbar-nav.ms-auto .nav-item.compact .nav-link .bi {
+        padding-right: 0;
+    }
+
+    .navbar .quarto-navbar-tools {
+        margin-left: 16px;
+    }
+
+    .navbar .quarto-color-scheme-toggle {
+        padding-inline: 0 !important;
+    }
+
+    .navbar #quarto-search {
+        margin-left: 16px;
+    }
+
+    .navbar #quarto-search.type-overlay .aa-Autocomplete {
+        width: auto;
+    }
+
+    .navbar #quarto-search .aa-DetachedSearchButton {
+        padding: 0;
+    }
 }
 
 /* Active navigation — light mode */

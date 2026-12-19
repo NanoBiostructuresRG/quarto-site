@@ -32,6 +32,8 @@
 /* Search */
 
 #quarto-search .aa-SubmitIcon {
+    width: var(--sip-icon-size);
+    height: var(--sip-icon-size);
     background-color: currentColor;
     mask: url("../icons/phosphor/magnifying-glass-light.svg")
           center / contain no-repeat;
@@ -40,6 +42,22 @@
 #quarto-search .aa-SubmitIcon path {
     fill: transparent;
 }
+
+.navbar #quarto-search.type-overlay .aa-Autocomplete svg.aa-SubmitIcon {
+    width: var(--sip-icon-size);
+    height: var(--sip-icon-size);
+}
+
+.navbar #quarto-search .aa-Autocomplete {
+    display: flex;
+    align-items: center;
+}
+
+.navbar #quarto-search .aa-DetachedSearchButtonIcon,
+.navbar #quarto-search .aa-SubmitIcon {
+    display: block;
+}
+
 
 /* Color scheme toggle */
 
