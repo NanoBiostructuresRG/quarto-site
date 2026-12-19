@@ -55,3 +55,29 @@
         gap: 8px;
     }
 }
+
+/* Utility icon spacing */
+
+.navbar-nav.navbar-nav-scroll.ms-auto {
+    gap: 16px;
+}
+
+.navbar-nav.ms-auto .nav-link {
+    padding-inline: 0;
+}
+
+/* Active navigation — light mode */
+
+body.quarto-light .navbar .nav-link.active {
+    color: #1E2023;
+    text-decoration: underline;
+    text-decoration-color: #5EE6A8;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+/* Active navigation — dark mode */
+
+body.quarto-dark .navbar .nav-link.active {
+    color: #5EE6A8;
+}

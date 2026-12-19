@@ -57,3 +57,16 @@
 body.quarto-dark .quarto-color-scheme-toggle .bi::before {
     mask-image: url("../icons/phosphor/sun-light.svg");
 }
+
+/* Bluesky */
+
+.navbar .bi-bluesky::before {
+    content: "";
+    display: inline-block;
+    width: var(--sip-icon-size);
+    height: var(--sip-icon-size);
+    background-color: currentColor;
+    mask: url("../icons/phosphor/butterfly-light.svg")
+          center / contain no-repeat;
+    vertical-align: middle;
+}
