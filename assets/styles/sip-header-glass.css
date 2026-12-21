@@ -1,0 +1,22 @@
+/* One transparent navigation surface, using Quarto's native controls. */
+body.quarto-light{--sip-glass-bg:rgba(255,255,255,.67);--sip-glass-border:rgba(30,32,35,.13);}
+body.quarto-dark{--sip-glass-bg:rgba(58,61,66,.57);--sip-glass-border:rgba(245,245,247,.13);}
+#quarto-header{background:transparent;box-shadow:none;border-bottom:0;}
+#quarto-header .navbar{background:var(--sip-glass-bg);border:1px solid var(--sip-glass-border);border-radius:18px;margin:18px clamp(14px,2.3vw,28px) 0;padding:0 18px;min-height:70px;backdrop-filter:blur(20px) saturate(130%);-webkit-backdrop-filter:blur(20px) saturate(130%);box-shadow:none;}
+#quarto-header .navbar-brand{font-size:15px;font-weight:700;letter-spacing:-.45px;margin-right:24px;}
+#quarto-header .navbar .nav-link{font-size:12px;font-weight:400;padding-block:13px;}
+#quarto-header .navbar .nav-link.active{font-weight:700;text-decoration-color:#5EE6A8;}
+#quarto-header .navbar-nav{gap:13px;}
+#quarto-header .navbar-container{max-width:1200px;}
+@media(min-width:992px){#quarto-header .navbar-collapse{justify-content:center;}#quarto-header .navbar-nav.me-auto{margin-inline:auto!important;}#quarto-header .navbar-nav.ms-auto{gap:16px;}}
+@media(max-width:991.98px){#quarto-header .navbar{min-height:64px;margin-top:15px;padding:0 16px;}#quarto-header .navbar-brand{margin-right:0;}#quarto-header .navbar-nav{gap:8px;}#quarto-header .navbar .nav-link{font-size:14px;padding-block:8px;}}
+@media(max-width:480px){#quarto-header .navbar{min-height:60px;margin:12px 12px 0;padding:0 12px;border-radius:15px;}#quarto-header .navbar-brand{font-size:13px;letter-spacing:-.3px;}#quarto-header .quarto-navbar-tools{gap:4px;}#quarto-header .navbar-toggler{padding:6px;}}
+/* Keep the two utility controls together on touch-sized viewports. */
+@media(max-width:991.98px){
+  #quarto-header .navbar .quarto-navbar-tools{margin-left:auto;}
+  #quarto-header .navbar #quarto-search{margin-left:16px;}
+}
+@media(max-width:350px){
+  #quarto-header .navbar #quarto-search{margin-left:8px;}
+  #quarto-header .navbar .navbar-brand{font-size:12px;}
+}

@@ -1,16 +1,49 @@
 ---
-title: "Research, software and reflections on science"
+title: "Science in Perspective"
 listing:
-  contents: posts
-  feed: true
-  sort: "date desc"
-  type: default
-  categories: false
-  sort-ui: false
-  filter-ui: false
-page-layout: article
-title-block-banner: true
+  - id: latest
+    contents: posts
+    feed: true
+    sort: "date desc"
+    template: assets/templates/_sip-latest.ejs.md
+    categories: false
+    sort-ui: false
+    filter-ui: false
+page-layout: custom
+title-block-banner: false
+title-block-style: none
+toc: false
 ---
 
+::: {#sip-home-r1}
+```{=html}
+<section class="sip-hero" data-sip-variant="0" aria-label="Perspective.">
+  <h1 class="sip-sr">Perspective.</h1>
+  <div class="sip-stage">
+    <img class="sip-still" data-mode="dark" src="assets/images/perspective-dark.webp" alt="Nested metallic frames and Perspective, dark theme">
+    <img class="sip-still" data-mode="light" src="assets/images/perspective-light.webp" alt="Nested metallic frames and Perspective, light theme">
+  </div>
+  <p class="sip-motion-note" id="sip-3d-status" role="status" aria-live="polite"></p>
+  <div class="sip-editorial">
+  <p>Research, software and reflections on science.</p>
+  <div class="sip-motion-controls">
+    <button type="button" id="sip-animate" aria-pressed="false" disabled>
+      <span class="sip-motion-label">Play rotation</span>
+    </button>
+  </div>
+  </div>
+</section>
+<script defer src="assets/scripts/three.min.js"></script>
+<script defer src="assets/scripts/sip-perspective.js"></script>
+```
 
+::: {.sip-publications}
+```{=html}
+<div class="sip-section-heading"><h2>Latest <span class="sip-signature">publications</span></h2></div>
+```
 
+::: {#latest}
+:::
+
+:::
+:::

@@ -1,0 +1,56 @@
+  .sip-signature{white-space:nowrap}
+  .sip-signature::after{content:"";display:inline-block;inline-size:.18em;block-size:.18em;margin-inline-start:.095em;vertical-align:baseline;background:#5EE6A8}
+  .sip-footer{padding:0 clamp(26px,4.3cqw,48px);border-top:1px solid var(--sip-footer-border)}
+  .sip-footer-main{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));column-gap:clamp(20px,3.2cqw,36px);row-gap:32px;padding:42px 0 39px;align-items:start;text-align:left}
+  .sip-footer-identity{min-width:0;max-width:100%}
+  .sip-footer-name{font-size:clamp(22px,2.7cqw,30px);line-height:1.23;letter-spacing:-.05em;font-weight:700;color:var(--sip-footer-fg);margin:0 0 15px}
+  .sip-footer-identity p{font-size:14px;line-height:1.7;max-width:38ch;color:var(--sip-footer-secondary);margin:0}
+  .sip-footer-nav{min-width:0;text-align:left}
+  .sip-footer-heading{font-size:17px;line-height:1.4;letter-spacing:-.025em;font-weight:700;margin:0 0 13px;color:var(--sip-footer-fg)}
+  .sip-footer-list{list-style:none;padding:0;margin:0;display:grid;gap:10px;color:var(--sip-footer-secondary);font-size:13px;line-height:1.55}
+  .sip-footer-list a:hover,.sip-license:hover{text-decoration:underline;color:var(--sip-footer-fg)}
+  .sip-footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:19px 0 24px;border-top:1px solid var(--sip-footer-border);color:var(--sip-footer-secondary);font-size:12px;line-height:1.5;text-align:left}
+  .sip-copyright{margin:0;white-space:normal}
+  .sip-license{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+  .sip-license-symbols{display:inline-flex;align-items:center;gap:4px}
+  .sip-license-symbols img{display:block;width:17px;height:17px;flex:none;opacity:.85}
+  body.quarto-dark .sip-license-symbols img{filter:invert(1)}
+  @media (max-width:660px){
+    .sip-footer-main{grid-template-columns:repeat(2,minmax(0,1fr));padding:32px 0;gap:28px}
+    .sip-footer-identity{grid-column:1/-1}
+    .sip-footer-identity p{max-width:48ch}
+    .sip-footer-bottom{gap:12px;padding:18px 0 23px;align-items:flex-start}
+  }
+  @media (max-width:480px){
+    .sip-footer{padding-inline:20px}
+    .sip-footer-main{row-gap:27px;column-gap:20px}
+    .sip-footer-name{font-size:24px;line-height:1.2;margin-bottom:11px}
+    .sip-footer-bottom{flex-direction:column}
+    .sip-footer-list{gap:11px}
+  }
+  @media (pointer:coarse){.sip-footer-list a{display:inline-block;min-height:44px;line-height:44px}.sip-footer-list{gap:1px}}
+  .sip-footer{--sip-footer-bg:#2C2F34;--sip-footer-fg:#F5F5F7;--sip-footer-secondary:#BEC3C9;--sip-footer-border:rgba(245,245,247,.17);--sip-footer-icon-filter:invert(1);background:var(--sip-footer-bg);color:var(--sip-footer-fg);color-scheme:dark;border-top:2px solid #5EE6A8;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;border-radius:0}
+  body.quarto-light .sip-footer{--sip-footer-bg:#E8E9EC;--sip-footer-fg:#1E2023;--sip-footer-secondary:#4A5058;--sip-footer-border:rgba(30,32,35,.15);--sip-footer-icon-filter:none;color-scheme:light}
+  .sip-footer .sip-footer-name,.sip-footer .sip-footer-heading{color:var(--sip-footer-fg)}
+  .sip-footer .sip-footer-identity p,.sip-footer .sip-footer-list,.sip-footer .sip-footer-list a,.sip-footer .sip-footer-list span{color:var(--sip-footer-secondary)}
+  .sip-footer .sip-footer-bottom{border-top-color:var(--sip-footer-border);color:var(--sip-footer-fg)}
+  .sip-footer .sip-copyright,.sip-footer .sip-license{color:var(--sip-footer-fg)}
+  .sip-footer .sip-license-symbols img{opacity:1;filter:var(--sip-footer-icon-filter)}
+  .sip-footer .sip-footer-list a:hover,.sip-footer .sip-license:hover{color:var(--sip-footer-fg);text-decoration:underline}
+  .sip-footer a:focus-visible{outline:2px solid var(--sip-footer-fg);outline-offset:3px}
+/* Native Quarto footer shell — one opaque tonal section. */
+footer.footer{padding:0;background:none;}
+footer.footer .nav-footer{display:block;width:100%;padding:0;border:0;background:none;}
+footer.footer .nav-footer-left,footer.footer .nav-footer-right{display:none;}
+footer.footer .nav-footer-center{width:100%;min-width:0;max-width:none;margin:0;padding:0;display:block;flex:initial;text-align:left;}
+footer.footer .nav-footer-center>p{margin:0;}
+.sip-footer{display:block;width:100%;margin:0;--sip-footer-bg:#E8E9EC;--sip-footer-fg:#1E2023;--sip-footer-secondary:#4A5058;--sip-footer-border:rgba(30,32,35,.15);--sip-footer-icon-filter:none;background:var(--sip-footer-bg);font-family:Manrope,sans-serif;color:var(--sip-footer-fg);}
+body.quarto-dark .sip-footer{--sip-footer-bg:#2C2F34;--sip-footer-fg:#F5F5F7;--sip-footer-secondary:#BEC3C9;--sip-footer-border:rgba(245,245,247,.17);--sip-footer-icon-filter:invert(1);color-scheme:dark;}
+.sip-footer-main,.sip-footer-bottom{max-width:1110px;margin-inline:auto;}
+.sip-footer a{text-decoration:none;}
+.sip-footer .sip-copyright{font-size:12px;color:var(--sip-footer-fg);}
+.sip-footer .sip-footer-name,.sip-footer .sip-footer-heading{border:0;padding:0;}
+.sip-footer .sip-license-symbols img{margin:0;}
+/* Article and section titles use the same square without changing metadata. */
+#quarto-document-content .quarto-title h1.title::after,.quarto-listing .listing-title a::after{content:"";display:inline-block;width:.18em;height:.18em;margin-inline-start:.095em;vertical-align:baseline;background:#5EE6A8;}
+#sip-home-r1 .listing-title a::after{content:none;}
