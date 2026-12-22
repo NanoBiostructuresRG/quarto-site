@@ -1,0 +1,46 @@
+---
+title: "Essays"
+lang: en
+aliases:
+  - perspectives.html
+listing:
+  - id: essay-list
+    contents: posts
+    include:
+      categories: Essays
+    sort: "date desc"
+    template: assets/templates/_sip-essays.ejs.md
+    categories: false
+    sort-ui: false
+    filter-ui: false
+page-layout: custom
+title-block-style: none
+title-block-banner: false
+toc: false
+---
+
+:::: {#sip-essays-root}
+
+::: {.sip-essays}
+
+```{=html}
+<div class="essays-heading">
+  <h1 class="essay-category" lang="en">Essays</h1>
+  <div class="keyword-filter" id="keyword-filter" hidden>
+    <span id="keyword-filter-name"></span>
+    <a href="essays.html" aria-label="Quitar filtro">×</a>
+  </div>
+</div>
+```
+
+::: {#essay-list}
+:::
+
+```{=html}
+<p class="sip-no-essays" id="keyword-empty" hidden>No hay ensayos para esta palabra clave.</p>
+<script defer src="assets/scripts/sip-essays.js"></script>
+```
+
+:::
+
+::::
