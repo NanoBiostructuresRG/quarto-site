@@ -3,6 +3,8 @@ title: "Science in Perspective"
 listing:
   - id: latest
     contents: posts
+    exclude:
+      title: "Test Publication"
     feed: true
     sort: "date desc"
     template: assets/templates/_sip-latest.ejs.md
@@ -35,6 +37,7 @@ toc: false
 </section>
 <script defer src="assets/scripts/three.min.js"></script>
 <script defer src="assets/scripts/sip-perspective.js"></script>
+<script defer src="assets/scripts/sip-exhibition.js"></script>
 ```
 
 ::: {.sip-publications}

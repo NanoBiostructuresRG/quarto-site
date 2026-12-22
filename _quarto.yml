@@ -48,6 +48,7 @@ format:
       - assets/styles/sip-header-glass.css
       - assets/styles/sip-footer.css
       - assets/styles/sip-home.css
+      - assets/styles/sip-exhibition.css
       - styles.css
     resources:
       - assets/fonts/**/*.woff2
