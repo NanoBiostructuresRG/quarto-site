@@ -1,6 +1,18 @@
 
 project:
   type: website
+  render:
+    - index.qmd
+    - research.qmd
+    - software.qmd
+    - essays.qmd
+    - tutorials.qmd
+    - about.qmd
+    - "posts/[0-9][0-9][0-9][0-9]/**/*.qmd"
+  pre-render:
+    - python _editorial/validate.py
+  post-render:
+    - python _editorial/check_output.py
 
 website:
   title: "Science in Perspective"
@@ -57,6 +69,9 @@ format:
       - assets/icons/creativecommons/*.svg
       - assets/images/*.webp
       - assets/images/authors/*.jpg
+      - assets/editorial-taxonomy.json
       - assets/scripts/*.js
       - assets/scripts/THREE-LICENSE.txt
 
+filters:
+  - _editorial/essay-layout.lua

@@ -3,3 +3,8 @@ _site/
 
 /.quarto/
 **/*.quarto_ipynb
+
+# Unpublished editorial manuscripts and their resources remain local.
+/posts/drafts/
+/_editorial/__pycache__/
+/_site-editorial/

@@ -3,8 +3,6 @@ title: "Science in Perspective"
 listing:
   - id: latest
     contents: posts
-    exclude:
-      title: "Test Publication"
     feed: true
     sort: "date desc"
     template: assets/templates/_sip-latest.ejs.md

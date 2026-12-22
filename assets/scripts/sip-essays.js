@@ -34,7 +34,13 @@
   if (filter) {
     const tag = new URLSearchParams(original.search).get('keyword');
     if (tag) {
-      filter.hidden=false; root.querySelector('#keyword-filter-name').textContent=tag;
+      filter.hidden=false;
+      const label=root.querySelector('#keyword-filter-name');
+      label.textContent=tag;
+      const lang=new URLSearchParams(original.search).get('lang')==='es'?'es':'en';
+      fetch(new URL('assets/editorial-taxonomy.json',site)).then(r=>r.ok?r.json():null).then(t=>{
+        if(t?.keywords?.[tag]?.[lang])label.textContent=t.keywords[tag][lang];
+      }).catch(()=>{});
       let shown=0;
       for (const entry of root.querySelectorAll('.essay-entry')) {
         let keys=[];try {keys=JSON.parse(decodeURIComponent(entry.dataset.keywords||'%5B%5D'));} catch (_) {}
@@ -105,6 +111,10 @@
     img.alt='';img.width=48;img.height=48;img.decoding='async';byline.prepend(img);
   }
   function normalizeResources(node,url) {
+    for(const el of node.querySelectorAll('[data-sip-montage]')){
+      const u=safeAsset(el.getAttribute('data-sip-montage'),url);
+      if(u)el.style.setProperty('--montage','url("'+u.replace(/"/g,'%22')+'")');
+    }
     for(const e of node.querySelectorAll('[src], [href], [poster], [srcset]')){
       for(const attr of ['src','href','poster']){
         const value=e.getAttribute(attr);if(!value)continue;

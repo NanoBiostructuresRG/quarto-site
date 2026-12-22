@@ -1,11 +1,10 @@
 ```{=html}
 <%
-const sections = new Set(['essays','research','software','tutorials','perspectives']);
 const plain = value => String(value || '').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
-const entries = items.filter(item => !String(item.path || '').includes('/test-listing/'));
+const entries = items;
 for (const entry of entries) {
  const title=plain(entry.title), words=title.split(' '), last=words.pop();
- const tags=(Array.isArray(entry.categories)?entry.categories:[entry.categories]).map(plain).filter(c=>c&&!sections.has(c.toLowerCase()));
+ const tags=(Array.isArray(entry.keywords)?entry.keywords:[entry.keywords]).map(plain).filter(Boolean);
 %>
 <article class="essay-entry" data-keywords="<%= encodeURIComponent(JSON.stringify(tags)) %>">
  <a href="<%= entry.path %>" class="essay-entry-link">

@@ -4,10 +4,8 @@ const text = x => String(x || '').replace(/<[^>]*>/g, ' ').replace(/&#(x[0-9a-f]
 const excerpt = x => { const t=text(x); if(t.length<=180)return t; const cut=t.slice(0,180),i=cut.lastIndexOf(' '); return cut.slice(0,i>0?i:180).replace(/[\s,;:.]+$/,'')+'…'; };
 const valid = ['Essays','Software','Research','Tutorials'];
 const category = item => {
- const path = String(item.path || '').toLowerCase();
- const primary = valid.find(c => path.includes('posts/'+c.toLowerCase()+'/'));
  const cats=Array.isArray(item.categories)?item.categories:[item.categories];
- return primary || valid.find(c=>cats.some(x=>String(x||'').toLowerCase()===c.toLowerCase())) || 'Publication';
+ return cats.find(c=>valid.includes(c)) || 'Publication';
 };
 const scene = c => c==='Essays'?'existence':(c==='Software'||c==='Tutorials')?'software':'research';
 const titleParts = title => {
@@ -17,7 +15,7 @@ const titleParts = title => {
  for(let i=1;i<words.length;i++){const l=words.slice(0,i).join(' '),r=words.slice(i).join(' '),score=Math.abs(l.length-r.length);if(score<dist){best=i;dist=score}}
  return [words.slice(0,best).join(' '),words.slice(best,-1),words[words.length-1]];
 };
-const entries=items.filter(x=>!String(x.path||'').includes('posts/perspectives/test-listing/')).slice(0,3);
+const entries=items.slice(0,3);
 %>
 <div class="exhibit-list">
 <% if (!entries.length) { %><p class="sip-empty">New articles will appear here.</p><% } %>

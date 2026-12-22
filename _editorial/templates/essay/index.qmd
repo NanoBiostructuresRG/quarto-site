@@ -1,0 +1,57 @@
+---
+publication-id: "SIP-000000" # Replace with a new permanent ID before rendering.
+title: "Título del ensayo"
+description: "Descripción editorial breve."
+author:
+  - name: Flavio F. Contreras-Torres
+    orcid: 0000-0003-2375-131X
+lang: es
+draft: true
+categories: [Essays]
+keywords: [epistemology]
+bibliography: references.bib
+# image: figures/cover.webp
+# image-alt: "Descripción de la portada"
+# image-dark: figures/cover-dark.webp
+# resources: [figures/*.webp]
+page-layout: custom
+title-block-style: none
+title-block-banner: false
+toc: false
+anchor-sections: false
+---
+
+:::::::: {#sip-essays-root}
+
+::::::: {.essay-reading}
+
+::: {.sip-metadata-head}
+:::
+
+:::::: {.reading-layout}
+
+::: {.sip-metadata-toc}
+:::
+
+::::: {.reading-body role="article" aria-label="Cuerpo del ensayo"}
+
+## Primera [sección]{.sip-signature} {#primera-seccion .essay-section}
+
+<!-- Escribir el texto aquí; usar citas Quarto [@clave] y figuras locales. -->
+
+## [Referencias]{.sip-signature} {#referencias .essay-section .reading-references}
+
+::: {#refs}
+:::
+
+:::::
+
+::::::
+
+```{=html}
+<script defer src="../../../assets/scripts/sip-essays.js"></script>
+```
+
+:::::::
+
+::::::::

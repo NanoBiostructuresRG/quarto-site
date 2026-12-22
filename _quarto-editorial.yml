@@ -1,2 +1,13 @@
+project:
+  output-dir: _site-editorial
+  render:
+    - index.qmd
+    - research.qmd
+    - software.qmd
+    - essays.qmd
+    - tutorials.qmd
+    - about.qmd
+    - "posts/**/*.qmd"
+
 website:
   draft-mode: visible
