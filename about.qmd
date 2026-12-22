@@ -1,6 +1,6 @@
 ---
 title: "About"
-image: profile_FFContreras.jpg
+image: assets/images/authors/profile_FFContreras.jpg
 ---
 
 ## About Science in Perspective

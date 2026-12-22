@@ -322,3 +322,82 @@ body:not(.quarto-dark) #sip-essays-root .essay-reading .reading-pull p{
   #sip-essays-root .essay-reading .editorial-emphasis{color:#111!important;font-weight:700;background:none!important}
   #sip-essays-root .essay-reading .reading-pull p{color:#111!important}
 }
+
+/* Continuous reading — native Quarto documents, one fixed glass header.
+   Scoped to Essays; other sections and the homepage retain their design. */
+#sip-essays-root.sip-continuous .essay-reading {
+  padding-block-start: clamp(48px,6.2cqw,88px);
+  padding-block-end: clamp(66px,8cqw,112px);
+  scroll-margin-top: 110px;
+}
+#sip-essays-root.sip-continuous .essay-reading + .essay-reading {
+  border-top: 1px solid var(--sip-border);
+  padding-block-start: clamp(64px,8.4cqw,118px);
+}
+#sip-essays-root.sip-continuous .essay-cover {
+  margin: 0 auto clamp(44px,6cqw,82px);
+  max-width: 1100px;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  background: var(--sip-panel);
+  border-radius: 4px;
+}
+#sip-essays-root.sip-continuous .essay-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 67% center;
+}
+body.quarto-light #sip-essays-root .essay-cover .cover-dark,
+body.quarto-dark #sip-essays-root .essay-cover .cover-light {
+  display: none;
+}
+#sip-essays-root.sip-continuous .reading-toc { top: 106px; }
+#sip-essays-root.sip-continuous .reading-body [id] { scroll-margin-top: 110px; }
+#sip-essays-root .reading-byline .author-avatar {
+  display: block;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 26%;
+  border: 1px solid var(--sip-border);
+  border-radius: 50%;
+  margin-inline-end: 4px;
+}
+#sip-essays-root.sip-continuous .essay-pagination { display: none; }
+#sip-essays-root .sip-stream-draft {
+  margin: 0 0 20px;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--sip-secondary);
+}
+body.sip-continuous-reader #quarto-draft-alert { display: none; }
+body.sip-continuous-reader #quarto-header { transform: none !important; }
+#sip-essays-root .sip-reader-next {
+  padding: 24px clamp(24px,7.3cqw,104px);
+  text-align: center;
+  color: var(--sip-secondary);
+  font-size: 14px;
+}
+#sip-essays-root .sip-reader-next[hidden] { display: none; }
+#sip-essays-root .sip-reader-next a { text-decoration: underline; }
+@container(max-width:900px) {
+  #sip-essays-root.sip-continuous .essay-cover { margin-bottom: clamp(40px,7cqw,58px); }
+  #sip-essays-root.sip-continuous .reading-toc { top: auto; }
+}
+@container(max-width:480px) {
+  #sip-essays-root.sip-continuous .essay-reading { padding-block-start: 48px; }
+  #sip-essays-root.sip-continuous .essay-reading + .essay-reading { padding-block-start: 72px; }
+  #sip-essays-root.sip-continuous .essay-cover { aspect-ratio: 4 / 3; margin-bottom: 42px; }
+  #sip-essays-root.sip-continuous .essay-cover img { object-position: 72% center; }
+  #sip-essays-root .reading-byline .author-avatar { width: 42px; height: 42px; flex-basis: 42px; }
+}
+@media print {
+  #sip-essays-root.sip-continuous .essay-reading { padding: 0 !important; }
+  #sip-essays-root.sip-continuous .essay-cover { max-height: 180pt; margin-bottom: 28pt; break-inside: avoid; }
+  #sip-essays-root[data-print-essay] .essay-reading:not(.print-active) { display: none !important; }
+  #sip-essays-root .sip-reader-next { display: none !important; }
+}
