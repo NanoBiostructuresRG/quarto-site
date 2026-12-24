@@ -28,7 +28,7 @@ Access to scientific knowledge should not come at the expense of the reader's pr
 
 The website is hosted on GitHub Pages. GitHub [records visitors' IP addresses for security purposes](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection). Domain registration and DNS services are provided by Cloudflare. Technical data processing by these providers is described in the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 
-Some components of the website currently load resources from Google Fonts, jsDelivr and cdnjs for typography and mathematical rendering. These connections may convey technical information to the external services.
+The website does not load fonts from external services. Some pages load resources from jsDelivr and cdnjs for mathematical rendering. These connections may convey technical information to the respective providers.
 
 The website uses local browser storage for functional preferences, including the light or dark display mode. Site search operates in the browser using the website's search index.
 
