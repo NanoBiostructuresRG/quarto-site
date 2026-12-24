@@ -34,7 +34,7 @@ The website uses local browser storage for functional preferences, including the
 
 ## Correspondence
 
-Personal information voluntarily provided through correspondence is used to respond to inquiries and, where necessary, maintain relevant editorial records. It is not used for commercial purposes.
+Correspondence is currently received through the editor’s institutional email account. Personal information voluntarily provided through correspondence is used to respond to inquiries and, where necessary, maintain relevant editorial records. It is not used for commercial purposes.
 
 ## External resources
 
@@ -42,6 +42,6 @@ The magazine contains links to scientific publications, repositories, software p
 
 ## Editorial responsibility
 
-Readers may contact the editor to request information, correction or deletion of their personal data held by the magazine. Changes to this policy will be dated and made publicly available.
+Readers may contact the editor at [contreras.flavio@tec.mx](mailto:contreras.flavio@tec.mx) to request information, correction or deletion of their personal data held by the magazine. Changes to this policy will be dated and made publicly available.
 
 :::::

@@ -28,9 +28,17 @@ Authors are responsible for their contributions and disclose relevant conflicts 
 
 Any relevant financial support will be disclosed. Such support confers no right to control or influence editorial decisions.
 
+## Contributions
+
+Science in Perspective publishes articles by its editor and welcomes contributions from invited authors and proposals accepted by the editor. Neither an invitation nor the acceptance of a proposal guarantees publication.
+
+All contributions are subject to editorial assessment before publication and must comply with this editorial policy. Authors retain copyright and agree to publish their original contributions under the CC BY-SA 4.0 license.
+
+Proposals are welcome in English or Spanish. To propose an article, send a brief outline of your idea to [contreras.flavio@tec.mx](mailto:contreras.flavio@tec.mx).
+
 ## Corrections and transparency
 
-Substantive corrections are dated and made visible, with an explanation of what changed and why. Articles may be revised or withdrawn when their conclusions can no longer be adequately supported.
+Substantive corrections are dated and made visible, with an explanation of what changed and why. Articles may be revised or withdrawn when their conclusions can no longer be adequately supported. Readers may [contact the editor](mailto:contreras.flavio@tec.mx) to report potential errors. Please include the article title or link.
 
 The use of artificial intelligence is disclosed when it materially contributes to the development of text, figures or scientific analysis. AI-generated material is subject to human verification and critical evaluation. Its use does not replace scientific evidence, primary sources or the author's responsibility for the published content.
 
