@@ -1,20 +1,86 @@
 ---
 title: "About"
-image: assets/images/authors/profile_FFContreras.jpg
+lang: en
+page-layout: custom
+title-block-style: none
+title-block-banner: false
+toc: false
+anchor-sections: false
 ---
 
-## About Science in Perspective
+::::::::: {#sip-about .sip-about}
 
-Science in Perspective is an independent space where research, scientific software and reflection meet. It publishes accounts of ongoing research, the tools built along the way, and essays on how science works and what it means.
+::::::: {.about-magazine aria-labelledby="about-magazine-heading"}
 
-## About the Author
+# How science comes to [know]{.sip-signature} {#about-magazine-heading}
 
-**Flavio F. Contreras-Torres**
+::: {.about-intro}
 
-Research Professor at Tecnologico de Monterrey and a member of the Institute for Obesity Research. 
-He leads the Nano & Biostructures Research Group. 
-He is a Level II member of Mexico’s National System of Researchers (SNII) under SECIHTI. 
-He serves on the Editorial Board of Biophysica (ISSN: 2673-4125). 
-Research interests: computational medicinal chemistry, chemical-space characterization, candidate prioritization, and scientific software development.
+*Science in Perspective* is an independent bilingual digital magazine dedicated to examining how scientific knowledge is developed, justified and revised.
 
-[ORCID](https://orcid.org/0000-0003-2375-131X) · [Google Scholar](https://scholar.google.com/citations?user=vV2vSG8AAAAJ&hl=es&oi=sra) · [Profile](https://flaviocontreras.link)
+:::
+
+Science is part of human culture, alongside philosophy and art. It draws on creativity and imagination, but it must be grounded in evidence, rigorous and verifiable methods, and critical thinking. Knowledge is part of the shared heritage of humanity. Scientific knowledge should not be the exclusive domain of universities, scholarly journals or academic publishers, nor should its validity be judged solely on the credentials of those who produce it.
+
+Digital technologies can help democratize scientific inquiry by widening access to information, research tools and means of publication. Equally important is ensuring that scientific knowledge remains open to examination, reuse and preservation.
+
+*Science in Perspective* was conceived within this understanding of science.
+
+Articles are published in English or Spanish for researchers, students and readers interested in the practice of science.
+
+[Essays](essays.qmd){.about-section-link} examine the nature and limits of scientific knowledge, while [Features](features.qmd){.about-section-link} trace the methods and evidence behind specific findings. Readers interested in applying or evaluating those methods can turn to [Guides](guides.qmd){.about-section-link}. The scientific tools developed by the author are collected separately under [Software](software.qmd){.about-section-link}.
+
+:::::::
+
+::::::: {.about-founder aria-labelledby="about-founder-heading"}
+
+## Founder and [Editor]{.sip-signature} {#about-founder-heading}
+
+:::: {.about-founder-grid}
+
+::: {.about-portrait}
+
+![](assets/images/authors/profile_FFContreras.jpg){fig-alt="Portrait of Flavio F. Contreras-Torres"}
+
+:::
+
+::: {.about-founder-copy}
+
+### Flavio F. Contreras-Torres
+
+His research focuses on computational medicinal chemistry, chemical-space characterization, candidate prioritization and scientific software development.
+
+He is a Research Professor at Tecnológico de Monterrey and a member of the Institute for Obesity Research. He leads the Nano & Biostructures Research Group and is a Level II member of Mexico's National System of Researchers (SNII) under SECIHTI. He serves on the Editorial Board of *Biophysica*.
+
+```{=html}
+<div class="about-profiles" aria-label="Professional profiles">
+  <a href="https://orcid.org/0000-0003-2375-131X" aria-label="ORCID" title="ORCID"><img src="assets/icons/brands/orcid.svg" alt="" width="25" height="25"></a>
+  <a href="https://scholar.google.com/citations?user=vV2vSG8AAAAJ&amp;hl=es&amp;oi=sra" aria-label="Google Scholar" title="Google Scholar"><img src="assets/icons/brands/googlescholar.svg" alt="" width="25" height="25"></a>
+  <a href="https://github.com/NanoBiostructuresRG/" aria-label="GitHub — NanoBiostructuresRG" title="GitHub"><img src="assets/icons/brands/github.svg" alt="" width="25" height="25"></a>
+  <a href="https://flaviocontreras.link" aria-label="Gravatar — professional profile" title="Gravatar"><img src="assets/icons/brands/gravatar.svg" alt="" width="25" height="25"></a>
+</div>
+```
+
+:::
+
+::::
+
+::: {.about-independence}
+**Editorial independence.** The editor is responsible for editorial decisions. The views expressed are those of the respective authors and do not represent the institutions with which they are affiliated.
+:::
+
+:::::::
+
+::::::: {.about-commitments aria-labelledby="about-commitments-heading"}
+
+## Editorial [Commitments]{.sip-signature} {#about-commitments-heading}
+
+Readers should be able to trace a scientific claim to its source and distinguish the available evidence from the author's interpretation. Uncertainties are made explicit. Articles do not undergo peer review unless explicitly stated.
+
+Substantive corrections are dated and kept visible. Authors disclose their involvement in the research or software they discuss.
+
+Original editorial content is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), unless otherwise noted. Completed articles will be archived in Zenodo with individual DOIs.
+
+:::::::
+
+:::::::::
