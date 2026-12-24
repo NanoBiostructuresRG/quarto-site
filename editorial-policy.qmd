@@ -1,0 +1,45 @@
+---
+title: "Editorial Policy"
+lang: en
+page-layout: custom
+title-block-style: none
+title-block-banner: false
+toc: false
+anchor-sections: false
+---
+
+::::: {#sip-policy .sip-policy}
+
+# Editorial [Policy]{.sip-signature}
+
+::: {.policy-date}
+Last revised: December 24, 2026
+:::
+
+## Scientific integrity
+
+Scientific claims are supported by identifiable sources. Distinctions are made between established knowledge, interpretation, hypothesis and uncertainty. Articles undergo editorial review but are not externally peer reviewed unless explicitly stated.
+
+When an article substantially questions the findings or methods of identifiable researchers, they will, whenever reasonably possible, be invited to respond before publication. Relevant public responses will be linked to the article. Editorial judgment remains independent.
+
+## Editorial independence
+
+Authors are responsible for their contributions and disclose relevant conflicts of interest, including their involvement in the research or software they discuss. Editorial decisions remain independent of institutional and commercial interests.
+
+Any relevant financial support will be disclosed. Such support confers no right to control or influence editorial decisions.
+
+## Corrections and transparency
+
+Substantive corrections are dated and made visible, with an explanation of what changed and why. Articles may be revised or withdrawn when their conclusions can no longer be adequately supported.
+
+The use of artificial intelligence is disclosed when it materially contributes to the development of text, figures or scientific analysis. AI-generated material is subject to human verification and critical evaluation. Its use does not replace scientific evidence, primary sources or the author's responsibility for the published content.
+
+## Open access
+
+All editorial content is freely accessible without subscriptions or registration. Unless otherwise indicated, original content is published under the [Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). Third-party materials and scientific software are subject to their respective licenses.
+
+## Digital preservation
+
+Completed articles will be archived in [Zenodo](https://zenodo.org/) with individual digital object identifiers (DOIs). Revised archived editions will be identified and linked to their corresponding versions.
+
+:::::

@@ -1,0 +1,86 @@
+/* Publication policies — a single editorial reading column. */
+body:has(#sip-policy) #title-block-header {display:none;}
+#sip-policy {
+  --policy-fg:#1E2023;
+  --policy-secondary:#4A5058;
+  --policy-mint:#5EE6A8;
+  color:var(--policy-fg);
+  max-width:960px;
+  margin-inline:auto;
+  padding:clamp(102px,11vw,164px) 30px clamp(96px,11vw,150px);
+  font-family:Manrope,sans-serif;
+  font-size:17px;
+  line-height:1.78;
+}
+body.quarto-dark #sip-policy {
+  --policy-fg:#F5F5F7;
+  --policy-secondary:#BEC3C9;
+}
+#sip-policy h1,#sip-policy h2 {color:var(--policy-fg);border:0;padding:0;}
+#sip-policy h1 {
+  font-size:clamp(35px,4.2vw,58px);
+  line-height:1.1;
+  font-weight:700;
+  letter-spacing:-.055em;
+  margin:0 0 19px;
+}
+#sip-policy .policy-date {
+  color:var(--policy-secondary);
+  font-size:14px;
+  margin:0 0 50px;
+}
+#sip-policy .policy-date p {
+  font-size:inherit;
+  line-height:1.5;
+  margin:0;
+}
+#sip-policy h2 {
+  font-size:clamp(23px,2.6vw,30px);
+  line-height:1.22;
+  font-weight:700;
+  letter-spacing:-.045em;
+  margin:0 0 18px;
+}
+#sip-policy .level2 {margin:0 0 42px;}
+#sip-policy .level2:last-child {margin-bottom:0;}
+#sip-policy p {
+  font-size:17px;
+  line-height:1.78;
+  max-width:70ch;
+  color:var(--policy-secondary);
+  margin:0 0 1.25em;
+}
+#sip-policy .level2 p:last-child {margin-bottom:0;}
+#sip-policy .policy-lead p {
+  font-size:clamp(23px,2.6vw,31px);
+  line-height:1.48;
+  letter-spacing:-.035em;
+  color:var(--policy-fg);
+  font-weight:550;
+  max-width:38ch;
+  margin:0 0 42px;
+}
+/* Editorial reading links — the same mint highlight in both color schemes. */
+#sip-policy a {
+  color:#1E2023;
+  background:var(--policy-mint);
+  font-weight:600;
+  padding:.035em .1em;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+}
+#sip-policy a:hover {
+  background:#88edbc;
+  color:#1E2023;
+  text-decoration:none;
+}
+#sip-policy a:focus-visible {outline:2px solid var(--policy-fg);outline-offset:4px;border-radius:2px;}
+@media(max-width:700px) {
+  #sip-policy {padding:94px 24px 90px;}
+  #sip-policy h1 {margin-bottom:15px;}
+  #sip-policy .policy-date {margin-bottom:34px;}
+  #sip-policy .level2 {margin-bottom:34px;}
+  #sip-policy .policy-lead p {margin-bottom:34px;}
+}

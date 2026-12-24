@@ -7,6 +7,8 @@ project:
     - guides.qmd
     - software.qmd
     - about.qmd
+    - editorial-policy.qmd
+    - privacy-policy.qmd
     - "posts/**/*.qmd"
 
 website:
