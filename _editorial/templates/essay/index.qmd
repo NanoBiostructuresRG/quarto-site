@@ -7,6 +7,9 @@ author:
     orcid: 0000-0003-2375-131X
 lang: es
 draft: true
+# doi: Add the reserved DOI only when preparing an approved archive.
+# version: 1 # Actual archived revision, once assigned.
+# citation: true # Enable after the publication citation layout is reviewed.
 categories: [Essays]
 keywords: [epistemology]
 bibliography: references.bib

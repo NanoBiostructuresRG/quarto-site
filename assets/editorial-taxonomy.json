@@ -1,10 +1,11 @@
 {
-  "schema-version": 1,
-  "sections": ["Research", "Software", "Essays", "Tutorials"],
+  "schema-version": 2,
+  "sections": ["Essays", "Features", "Guides"],
   "keywords": {
     "scientific-realism": {"en": "Scientific realism", "es": "Realismo científico"},
     "ontology": {"en": "Ontology", "es": "Ontología"},
     "epistemology": {"en": "Epistemology", "es": "Epistemología"},
-    "molecular-representation": {"en": "Molecular representation", "es": "Representación molecular"}
+    "molecular-representation": {"en": "Molecular representation", "es": "Representación molecular"},
+    "scientific-software": {"en": "Scientific software", "es": "Software científico"}
   }
 }

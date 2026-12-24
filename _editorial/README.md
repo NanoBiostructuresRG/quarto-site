@@ -1,20 +1,22 @@
-# Science in Perspective — Publication contract (v1)
+# Science in Perspective — Publication contract (v2)
 
 Each publication is an independent Quarto document. No database or external
 service is needed. The unique source of editorial metadata is its YAML header.
 The central controlled vocabulary is `assets/editorial-taxonomy.json`;
 extend it intentionally with stable keyword IDs and English/Spanish labels.
-Categories are the four approved editorial sections, with the primary section
-first and any additional sections following. Categories and keywords are
-distinct. Essay keyword labels, author and title are generated from metadata.
+Categories is a singleton list: exactly one editorial genre, Essays, Features
+or Guides. Software is a separate resource catalogue, not an article genre;
+use the controlled keyword scientific-software for software-related articles.
+Essay keyword labels, author and title are generated from metadata.
 
 ## Authoring (Windows PowerShell)
 
 Install PyYAML only if missing: `python -m pip install PyYAML`.
 For a new essay copy the folder `_editorial/templates/essay` to
 `posts/drafts/<stable-slug>`; use `_editorial/templates/article` for other
-sections. If Essays is an additional section, use the essay template so the
-reader can load it continuously. Replace SIP-000000 with the next unused permanent SIP-###### ID.
+genres (Features or Guides). Replace SIP-000000 with the next unused permanent
+SIP-###### ID. The first essay keeps its existing ID and Essays genre; no
+migration of its manuscript or figures is needed.
 Use a separate ID for each translation, linked with `translation-of`.
 Keep figures under the article's `figures/`, cite from `references.bib`,
 and choose keyword IDs from the taxonomy. For a cover specify local
@@ -43,7 +45,15 @@ publication dates. Editorial output is isolated in ignored `_site-editorial/`.
 Move the approved folder to `posts/YYYY/<stable-slug>/`, add its actual first
 publication date, set `draft: false`, and run the validator and normal render.
 Preserve the ID, year and slug for future edits; use `date-modified` for
-updates. Use related IDs and optional `translation-of`; use `aliases` only
+updates. The canonical site base is https://scienceinperspective.org/; confirm
+DNS and HTTPS before publishing. Zenodo is the chosen preservation repository.
+Use the optional top-level bare `doi` (never a fabricated DOI) and optional
+positive integer `version` only when assigned. Quarto citation output can
+be enabled with `citation: true` after reviewing its rendered layout.
+A citation mapping may include real issue/volume numbers if numbering is adopted.
+Do not assign artificial issues or volumes to continuous publications.
+Archive only the approved manuscript package; DOI registration and release
+require separate explicit approval. Use related IDs and optional `translation-of`; use `aliases` only
 for authorized redirects from genuine old public URLs. Never push drafts or
 publish the editorial profile. Use selective Git staging and inspect the
 staged file list. The normal build writes to `_site/`.

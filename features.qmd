@@ -1,0 +1,17 @@
+---
+title: "Features"
+lang: en
+aliases:
+  - research.html
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  include:
+    categories: Features
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+Articles on how scientific knowledge is obtained and supported, examining the evidence, methods and models behind the findings.

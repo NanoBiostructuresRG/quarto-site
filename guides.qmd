@@ -1,0 +1,17 @@
+---
+title: "Guides"
+lang: en
+aliases:
+  - tutorials.html
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  include:
+    categories: Guides
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+Practical guides to applying and evaluating scientific methods, with attention to their assumptions and limitations.

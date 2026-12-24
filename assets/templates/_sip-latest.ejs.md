@@ -2,12 +2,12 @@
 <%
 const text = x => String(x || '').replace(/<[^>]*>/g, ' ').replace(/&#(x[0-9a-f]+|[0-9]+);|&(amp|lt|gt|quot|apos|nbsp);/gi, (m,n,e) => { if(n){const v=n[0].toLowerCase()==='x'?parseInt(n.slice(1),16):parseInt(n,10);return Number.isFinite(v)&&v>0&&v<=0x10ffff?String.fromCodePoint(v):m}return ({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '})[e.toLowerCase()]||m }).replace(/\s+/g,' ').trim();
 const excerpt = x => { const t=text(x); if(t.length<=180)return t; const cut=t.slice(0,180),i=cut.lastIndexOf(' '); return cut.slice(0,i>0?i:180).replace(/[\s,;:.]+$/,'')+'…'; };
-const valid = ['Essays','Software','Research','Tutorials'];
+const valid = ['Essays','Features','Guides'];
 const category = item => {
  const cats=Array.isArray(item.categories)?item.categories:[item.categories];
  return cats.find(c=>valid.includes(c)) || 'Publication';
 };
-const scene = c => c==='Essays'?'existence':(c==='Software'||c==='Tutorials')?'software':'research';
+const scene = c => c==='Essays'?'existence':c==='Guides'?'software':'research';
 const titleParts = title => {
  const words = text(title).split(' ').filter(Boolean);
  if(words.length<2)return ['',[],words[0]||''];

@@ -2,10 +2,10 @@ project:
   output-dir: _site-editorial
   render:
     - index.qmd
-    - research.qmd
-    - software.qmd
     - essays.qmd
-    - tutorials.qmd
+    - features.qmd
+    - guides.qmd
+    - software.qmd
     - about.qmd
     - "posts/**/*.qmd"
 

@@ -58,8 +58,41 @@ class EditorialContract(unittest.TestCase):
         self.assertEqual(self.run_validator(), 1)
 
     def test_multiple_sections(self):
-        self.write(categories=["Essays","Research"])
+        self.write(categories=["Essays","Features"])
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_features(self):
+        self.write(categories=["Features"])
         self.assertEqual(self.run_validator(), 0)
+
+    def test_guides_software_topic(self):
+        self.write(categories=["Guides"], keywords=["scientific-software"])
+        self.assertEqual(self.run_validator(), 0)
+
+    def test_software_not_genre(self):
+        self.write(categories=["Software"], keywords=["scientific-software"])
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_legacy_genre_rejected(self):
+        self.write(categories=["Research"])
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_valid_archive_metadata(self):
+        self.write(doi="10.5281/zenodo.1234567", version=1,
+                   citation={"type":"post-weblog", "container-title":"Science in Perspective"})
+        self.assertEqual(self.run_validator(), 0)
+
+    def test_doi_url_rejected(self):
+        self.write(doi="https://doi.org/10.5281/zenodo.1234567")
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_invalid_version(self):
+        self.write(version=0)
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_duplicate_doi_field(self):
+        self.write(doi="10.5281/zenodo.1234567", citation={"doi":"10.5281/zenodo.1234567"})
+        self.assertEqual(self.run_validator(), 1)
 
     def test_wrong_year(self):
         self.write("2027/fixture", draft=False, date="2026-12-22", image="cover.webp",

@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 POSTS = ROOT / "posts"
 ID = re.compile(r"SIP-[0-9]{6}")
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+DOI = re.compile(r"10\.[0-9]{4,9}/[^\s]+")
 ORCID = re.compile(r"[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]")
 
 
@@ -86,7 +87,7 @@ def main():
     try:
         taxonomy = json.loads((ROOT / "assets/editorial-taxonomy.json").read_text(encoding="utf-8"))
         sections, vocab = taxonomy["sections"], taxonomy["keywords"]
-        if (not strings(sections) or len(set(sections)) != len(sections)
+        if (taxonomy.get("schema-version") != 2 or sections != ["Essays", "Features", "Guides"]
                 or not isinstance(vocab, dict)
                 or any(not SLUG.fullmatch(k) or not isinstance(v, dict)
                        or any(not isinstance(v.get(lang), str) or not v[lang].strip() for lang in ("en", "es"))
@@ -123,17 +124,31 @@ def main():
         if not author_ok(meta.get("author")):
             err("author requires name and, if supplied, a valid ORCID identifier")
         cats = meta.get("categories")
-        if not strings(cats) or not cats or len(set(cats)) != len(cats) or any(c not in sections for c in cats):
-            err("categories must contain unique editorial sections from taxonomy; first is primary")
+        if not strings(cats) or len(cats) != 1 or cats[0] not in sections:
+            err("categories must contain exactly one editorial genre: Essays, Features or Guides")
         if isinstance(cats, list) and "Essays" in cats and (
             "{.essay-reading}" not in body or "{.sip-metadata-head}" not in body
         ):
-            err("any article appearing in Essays must use the continuous essay template")
+            err("Essays must use the continuous essay template")
         keys = meta.get("keywords")
         if not strings(keys) or not keys or len(set(keys)) != len(keys) or any(k not in vocab for k in keys):
             err("keywords must contain unique controlled IDs from editorial-taxonomy.json")
         elif isinstance(cats, list) and "Essays" in cats and len(keys) > 3:
             err("Essays allows a maximum of three keywords")
+        if "doi" in meta and (not isinstance(meta["doi"], str) or not DOI.fullmatch(meta["doi"])):
+            err("doi must be a bare DOI (10.<prefix>/<suffix>), not a URL")
+        if "version" in meta and (type(meta["version"]) is not int or meta["version"] < 1):
+            err("version must be a positive integer when assigned")
+        citation = meta.get("citation")
+        if isinstance(citation, dict):
+            if "doi" in citation:
+                err("use the top-level doi only; Quarto derives citation_doi from it")
+            for field in ("issue", "volume"):
+                if field in citation and (not isinstance(citation[field], (str, int))
+                        or isinstance(citation[field], bool) or not str(citation[field]).strip()):
+                    err(f"citation.{field} must identify an actual issue or volume")
+        elif "citation" in meta and type(citation) is not bool:
+            err("citation must be a mapping or boolean")
         if type(meta.get("draft")) is not bool:
             err("draft must be explicitly true or false")
         is_draft = meta.get("draft") is True

@@ -1,19 +1,12 @@
 ---
 title: "Software"
-listing:
-  id: related-posts
-  contents: posts
-  sort: "date desc"
-  type: default
-  include:
-    categories: Software
+lang: en
 ---
 
-## Scientific Software
+Scientific tools developed by the author. This catalogue is separate from the editorial genres: an essay, feature or guide may discuss a software tool.
 
-Scientific software development and computational tools.
+## LigandHub
 
-## Related Publications
+A computational platform for cheminformatics workflows.
 
-::: {#related-posts}
-:::
+[Project website](https://ligandhub.dev/)

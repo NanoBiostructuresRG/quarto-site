@@ -25,7 +25,7 @@ toc: false
   </div>
   <p class="sip-motion-note" id="sip-3d-status" role="status" aria-live="polite"></p>
   <div class="sip-editorial">
-  <p>Research, software and reflections on science.</p>
+  <p>How science comes to know.</p>
   <div class="sip-motion-controls">
     <button type="button" id="sip-animate" aria-pressed="false" disabled>
       <span class="sip-motion-label">Play rotation</span>
