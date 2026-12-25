@@ -1,1 +1,1 @@
-Sitemap: https://nanobiostructuresrg.github.io/quarto-site/sitemap.xml
+Sitemap: https://scienceinperspective.org/sitemap.xml

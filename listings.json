@@ -1,28 +1,22 @@
 [
   {
-    "listing": "/tutorials.html",
+    "listing": "/features.html",
     "items": []
-  },
-  {
-    "listing": "/research.html",
-    "items": [
-      "/posts/perspectives/test-listing/index.html"
-    ]
-  },
-  {
-    "listing": "/perspectives.html",
-    "items": [
-      "/posts/perspectives/test-listing/index.html"
-    ]
   },
   {
     "listing": "/index.html",
     "items": [
-      "/posts/perspectives/test-listing/index.html"
+      "/posts/2026/una-voz-entre-miles-de-millones/index.html"
     ]
   },
   {
-    "listing": "/software.html",
+    "listing": "/essays.html",
+    "items": [
+      "/posts/2026/una-voz-entre-miles-de-millones/index.html"
+    ]
+  },
+  {
+    "listing": "/guides.html",
     "items": []
   }
 ]

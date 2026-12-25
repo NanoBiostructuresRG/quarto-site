@@ -6,30 +6,19 @@
       version="2.0">
 <channel>
 <title>Science in Perspective</title>
-<link>https://nanobiostructuresrg.github.io/quarto-site/</link>
-<atom:link href="https://nanobiostructuresrg.github.io/quarto-site/index.xml" rel="self" type="application/rss+xml"/>
-<description>An independent space for scientific knowledge, computational research, and intellectual reflection.</description>
+<link>https://scienceinperspective.org/</link>
+<atom:link href="https://scienceinperspective.org/index.xml" rel="self" type="application/rss+xml"/>
+<description>An independent bilingual digital magazine dedicated to examining how scientific knowledge is developed, justified and revised.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sat, 19 Dec 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:00:00 GMT</lastBuildDate>
 <item>
-  <title>Test Publication</title>
+  <title>Una voz entre miles de millones</title>
   <dc:creator>Flavio F. Contreras-Torres</dc:creator>
-  <link>https://nanobiostructuresrg.github.io/quarto-site/posts/perspectives/test-listing/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>Temporary publication for testing category-based listings.</p>
-
-
-
- ]]></description>
-  <category>Research</category>
-  <category>Perspectives</category>
-  <guid>https://nanobiostructuresrg.github.io/quarto-site/posts/perspectives/test-listing/</guid>
-  <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
+  <link>https://scienceinperspective.org/posts/2026/una-voz-entre-miles-de-millones/</link>
+  <description><![CDATA[ undefined ]]></description>
+  <category>Essays</category>
+  <guid>https://scienceinperspective.org/posts/2026/una-voz-entre-miles-de-millones/</guid>
+  <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

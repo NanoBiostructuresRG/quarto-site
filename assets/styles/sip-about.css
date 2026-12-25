@@ -1,0 +1,89 @@
+/* Hide the redundant default About title; keep one main h1 in the composition. */
+body:has(#sip-about) #title-block-header {display:none;}
+/* Science in Perspective — About. No change to the global layout. */
+#sip-about {
+  --about-fg: #1E2023;
+  --about-secondary: #4A5058;
+  --about-rule: rgba(30,32,35,.16);
+  --about-note: #E8E9EC;
+  --about-mint: #5EE6A8;
+  color: var(--about-fg);
+  max-width: 960px;
+  margin-inline: auto;
+  padding: clamp(102px, 11vw, 164px) 30px clamp(96px, 11vw, 150px);
+  font-family: Manrope,sans-serif;
+  line-height: 1.7;
+  font-size: 17px;
+}
+body.quarto-dark #sip-about {
+  --about-fg: #F5F5F7;
+  --about-secondary: #BEC3C9;
+  --about-rule: rgba(245,245,247,.16);
+  --about-note: #2C2F34;
+}
+#sip-about h1, #sip-about h2, #sip-about h3 {color:var(--about-fg); border:0;padding:0;}
+#sip-about h1 {
+  font-size: clamp(35px, 4.2vw, 58px);
+  line-height:1.1;
+  font-weight:700;
+  letter-spacing:-.055em;
+  margin:0 0 42px;
+}
+#sip-about h2 {font-size:clamp(25px,2.7vw,34px);font-weight:700;letter-spacing:-.045em;margin:0 0 36px;}
+#sip-about h3 {font-size:clamp(22px,2.4vw,29px);line-height:1.3;font-weight:650;letter-spacing:-.04em;margin:0 0 20px;}
+#sip-about p {margin:0 0 1.25em;color:var(--about-secondary);max-width:70ch;}
+#sip-about .about-magazine>p,#sip-about .about-commitments>p {font-size:17px;line-height:1.78;}
+/* Inline mint highlight, matching the editorial-emphasis style in Essays. */
+#sip-about .about-magazine a.about-section-link {
+  color:#1E2023;
+  background:var(--about-mint);
+  font-weight:600;
+  padding:.035em .1em;
+  text-decoration:none;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+}
+#sip-about .about-magazine a.about-section-link:hover {
+  background:#88edbc;
+  color:#1E2023;
+  text-decoration:none;
+}
+#sip-about .about-intro p {
+  font-size:clamp(23px,2.6vw,31px);
+  color:var(--about-fg);
+  line-height:1.48;
+  letter-spacing:-.035em;
+  font-weight:550;
+  max-width:38ch;
+  margin-bottom:25px;
+}
+#sip-about .about-intro em {font-style:normal;font-weight:730;}
+#sip-about a {color:var(--about-fg);text-underline-offset:3px;}
+#sip-about a:focus-visible {outline:2px solid var(--about-fg);outline-offset:4px;border-radius:2px;}
+#sip-about .about-founder,#sip-about .about-commitments {margin-top:clamp(66px,8vw,112px);padding-top:38px;border-top:1px solid var(--about-rule);}
+#sip-about .about-founder-grid {display:grid;grid-template-columns:minmax(150px,218px) minmax(0,1fr);gap:clamp(26px,4vw,55px);align-items:start;}
+#sip-about .about-portrait {max-width:218px;}
+#sip-about .about-portrait :is(p,figure,.quarto-figure){margin:0;}
+#sip-about .about-portrait img{width:100%;height:auto;display:block;border-radius:10px;aspect-ratio:543/720;object-fit:cover;filter:grayscale(1);}
+#sip-about .about-founder-copy p {font-size:16px;line-height:1.75;}
+#sip-about .about-profiles {display:flex;gap:12px;align-items:center;margin-top:20px;}
+#sip-about .about-profiles a {display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--about-rule);border-radius:50%;text-decoration:none;}
+#sip-about .about-profiles a:hover {border-color:var(--about-fg);}
+#sip-about .about-profiles img {display:block;}
+body.quarto-dark #sip-about .about-profiles img {filter:invert(1);}
+#sip-about .about-independence {
+  background:var(--about-note);border-left:3px solid var(--about-mint);
+  padding:20px 24px;margin-top:35px;
+  font-size:14px;line-height:1.65;
+  color:var(--about-secondary);
+}
+#sip-about .about-independence p {margin:0;max-width:none;}
+#sip-about .about-independence strong {color:var(--about-fg);}
+@media(max-width:700px){
+  #sip-about {padding:94px 24px 90px;}
+  #sip-about h1{margin-bottom:28px;}
+  #sip-about .about-founder-grid{grid-template-columns:1fr;gap:28px;}
+  #sip-about .about-portrait{max-width:176px;}
+  #sip-about .about-independence{padding:17px 18px;}
+  #sip-about .about-founder,#sip-about .about-commitments{padding-top:29px;}
+}

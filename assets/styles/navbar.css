@@ -1,0 +1,128 @@
+/* Science in Perspective */
+/* Navigation and header */
+
+.navbar {
+    min-height: 72px;
+    padding-block: 16px;
+    padding-inline: 24px;
+}
+
+.navbar > .container-fluid {
+    max-width: var(--sip-site-width);
+    margin-inline: auto;
+    padding-inline: 0;
+}
+
+/* Site identity */
+
+.navbar-brand {
+    margin-right: 32px;
+}
+
+/* Navigation */
+
+.navbar-nav {
+    align-items: center;
+    gap: 16px;
+}
+
+.navbar .nav-link {
+    position: relative;
+    padding-block: 8px;
+}
+
+/* Utility icons */
+
+.navbar .quarto-navbar-tools {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Responsive navigation */
+
+@media (max-width: 991.98px) {
+    .navbar {
+        padding-inline: 16px;
+    }
+
+    .navbar-brand {
+        margin-right: 16px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
+
+/* Utility icons in mobile menu */
+
+@media (max-width: 991.98px) {
+    .navbar .navbar-nav.ms-auto {
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        padding-left: 0.6rem;
+    }
+
+    .navbar .navbar-nav.ms-auto .nav-item.compact .nav-link {
+        padding-inline: 0;
+    }
+
+    .navbar .navbar-nav.ms-auto .nav-item.compact .nav-link .bi {
+        padding-right: 0;
+    }
+}
+
+/* Utility icon spacing (desktop) */
+
+@media (min-width: 992px) {
+    .navbar .navbar-nav.ms-auto {
+        gap: 16px;
+    }
+
+    .navbar .navbar-nav.ms-auto .nav-item.compact .nav-link {
+        padding-inline: 0;
+    }
+
+    .navbar .navbar-nav.ms-auto .nav-item.compact .nav-link .bi {
+        padding-right: 0;
+    }
+
+    .navbar .quarto-navbar-tools {
+        margin-left: 16px;
+    }
+
+    .navbar .quarto-color-scheme-toggle {
+        padding-inline: 0 !important;
+    }
+
+    .navbar #quarto-search {
+        margin-left: 16px;
+    }
+
+    .navbar #quarto-search.type-overlay .aa-Autocomplete {
+        width: auto;
+    }
+
+    .navbar #quarto-search .aa-DetachedSearchButton {
+        padding: 0;
+    }
+}
+
+/* Active navigation — light mode */
+
+body.quarto-light .navbar .nav-link.active {
+    color: #1E2023;
+    text-decoration: underline;
+    text-decoration-color: #5EE6A8;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+/* Active navigation — dark mode */
+
+body.quarto-dark .navbar .nav-link.active {
+    color: #5EE6A8;
+}
