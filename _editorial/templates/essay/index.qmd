@@ -2,8 +2,12 @@
 publication-id: "SIP-000000" # Replace with a new permanent ID before rendering.
 title: "Título del ensayo"
 description: "Descripción editorial breve."
+# abstract: "Resumen definitivo (distinto de description)."
+# short-title: "Título abreviado para páginas interiores."
 author:
   - name: Flavio F. Contreras-Torres
+    short-name: F.F. Contreras-Torres
+    citation-name: Contreras-Torres, F. F.
     orcid: 0000-0003-2375-131X
 lang: es
 draft: true

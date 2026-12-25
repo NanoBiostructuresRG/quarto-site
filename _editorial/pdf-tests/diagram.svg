@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120" role="img">
+  <title>Flujo de composición de prueba</title>
+  <rect x="20" y="25" width="120" height="70" rx="5" fill="#EDF8F2" stroke="#25764E"/>
+  <rect x="180" y="25" width="120" height="70" rx="5" fill="#EDF8F2" stroke="#25764E"/>
+  <rect x="340" y="25" width="120" height="70" rx="5" fill="#EDF8F2" stroke="#25764E"/>
+  <g font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1E2023">
+    <text x="80" y="65">Entrada</text><text x="240" y="65">Composición</text><text x="400" y="65">Salida</text>
+  </g>
+  <g stroke="#25764E" fill="#25764E"><path d="M140 60H175M300 60H335" stroke-width="2"/><path d="M170 55L180 60L170 65ZM330 55L340 60L330 65Z"/></g>
+</svg>

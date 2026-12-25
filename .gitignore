@@ -8,3 +8,6 @@ _site/
 /posts/drafts/
 /_editorial/__pycache__/
 /_site-editorial/
+
+# Local-only PDF previews and archive candidates.
+/_pdf/

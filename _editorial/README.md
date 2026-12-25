@@ -64,3 +64,11 @@ and updates the URL to the actual canonical article route. At higher volumes,
 measure build size/time and reader/search performance; review archiving and
 bounded loading before adopting extra infrastructure. SQLite may later be
 generated from these source files without changing the publication contract.
+
+## PDF composition
+
+See [PDF-STANDARD.md](PDF-STANDARD.md) for the approved visual contract,
+native article metadata, local rendering, verification and preservation.
+The PDF format is independent of the website build. Use
+`python _editorial/test_pdf.py` before production and
+`python _editorial/render_pdf.py posts/drafts/<slug>/index.qmd` for a proof.

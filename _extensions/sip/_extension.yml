@@ -1,0 +1,19 @@
+title: Science in Perspective PDF
+author: Science in Perspective
+version: 1.0.1
+quarto-required: ">=1.11.9"
+contributes:
+  formats:
+    typst:
+      template-partials:
+        - typst-template.typ
+        - typst-show.typ
+      filters:
+        - pdf-body.lua
+      pdf-standard: a-2u
+      keep-typ: true
+      toc: false
+      number-sections: false
+      bibliography-style: apa
+      execute:
+        enabled: false

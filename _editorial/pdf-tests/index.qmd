@@ -1,0 +1,130 @@
+---
+publication-id: SIP-000000
+title: "Composición editorial: una prueba de continuidad y lectura"
+short-title: "Prueba de continuidad"
+description: "Prueba técnica, no publicación."
+abstract: "Esta muestra técnica verifica el formato editorial de Science in Perspective sin utilizar un manuscrito destinado a publicación. Se comprueba la organización de los datos bibliográficos, la continuidad del texto, el uso de palabras clave controladas, la reproducción de elementos científicos y la numeración de las páginas. Las secciones incluyen párrafos de prueba, una referencia bibliográfica y una expresión matemática. No se presenta un resultado de investigación ni se atribuye ninguna conclusión científica al autor. El documento permite comprobar el comportamiento de la composición cuando el contenido excede la primera página."
+author:
+  - name: Flavio F. Contreras-Torres
+    short-name: F.F. Contreras-Torres
+    citation-name: Contreras-Torres, F. F.
+    orcid: 0000-0003-2375-131X
+lang: es
+draft: true
+categories: [Essays]
+keywords: [scientific-realism, ontology, epistemology]
+bibliography: references.bib
+---
+
+:::::::: {#sip-essays-root}
+
+::::::: {.essay-reading}
+
+::: {.sip-metadata-head}
+:::
+
+:::::: {.reading-layout}
+
+::: {.sip-metadata-toc}
+:::
+
+::::: {.reading-body role="article"}
+## Introducción
+
+Esta es una muestra técnica no destinada a publicación. Los textos comprueban el flujo de composición sin reconstruir ni sustituir el manuscrito editorial.
+
+## Sección de prueba 1
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+
+## Sección de prueba 2
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+
+## Sección de prueba 3
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+
+## Sección de prueba 4
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+
+## Sección de prueba 5
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+
+## Sección de prueba 6
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+
+## Sección de prueba 7
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+El documento debe conservar una relación estable entre la jerarquía tipográfica, los márgenes y la extensión de los párrafos. Este contenido deliberadamente repetitivo permite examinar la paginación natural y verificar que los encabezados, las referencias y los elementos visuales se mantienen dentro de la caja editorial. La composición no presupone una cantidad fija de páginas. Cada sección debe conservarse íntegra.
+
+## Elementos científicos
+
+La @fig-test representa únicamente un flujo de prueba.
+
+![Diagrama de composición](diagram.svg){#fig-test width=80% fig-alt="Tres etapas: entrada, composición y salida."}
+
+| Elemento | Estado |
+|:---------|:-------|
+| Figura | Prueba |
+| Tabla | Prueba |
+
+: Tabla de comprobación {#tbl-test}
+
+Consulta de [Quarto](https://quarto.org/).
+
+Una cita de prueba [@kuhn1962]. Una ecuación de prueba: $E = mc^2$.
+
+## [Referencias]{.sip-signature} {#referencias .essay-section .reading-references}
+
+::: {#refs}
+:::
+
+:::::
+
+::::::
+
+```{=html}
+<script defer src="../../../assets/scripts/sip-essays.js"></script>
+```
+
+:::::::
+
+::::::::
