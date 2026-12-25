@@ -11,3 +11,6 @@ _site/
 
 # Local-only PDF previews and archive candidates.
 /_pdf/
+
+# Private Word intake, conversion audit and archive metadata.
+/_intake/

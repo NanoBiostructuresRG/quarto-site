@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import argparse
-import datetime as dt
 import hashlib
 import json
 import os
@@ -14,13 +13,15 @@ import sys
 import tempfile
 
 import yaml
+from article_type import resolve_type, check_language_package
+from validate import read_qmd, author_ok, iso_date
 import fitz
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_pdf"
-VERSION = "1.0.1"
+VERSION = "1.0.3"
 QUARTO = "1.11.9"
 TYPST = "0.15.1"
 GENRES = {"Essays": "ESSAY", "Features": "FEATURE", "Guides": "GUIDE"}
@@ -72,7 +73,7 @@ def metadata(source, fixture=False, final=False):
     match = re.match(r"\A---\s*\n(.*?)\n---\s*\n(.*)\Z", text, re.S)
     if not match:
         fail("Expected a YAML front matter and article body")
-    m = yaml.safe_load(match.group(1))
+    m, _ = read_qmd(source)
     body = match.group(2)
     # Known website-only shell/script and HTML comments are discarded by filter.
     # Fail closed on legacy raw HTML or raw format blocks instead of losing text.
@@ -92,12 +93,16 @@ def metadata(source, fixture=False, final=False):
     if not isinstance(categories, list) or len(categories) != 1 or categories[0] not in GENRES:
         fail("Choose exactly one editorial article genre")
     title = require_string(m.get("title"), "title")
-    abstract = require_string(m.get("abstract"), "abstract (not description)")
+    kind = resolve_type(m)
+    check_language_package(m, body)
+    abstract = "" if kind == "editorial" else require_string(m.get("abstract"), "abstract (not description)")
     if "\n" in abstract:
         fail("Use a single plain-text abstract paragraph")
     author_list = m.get("author")
     if not isinstance(author_list, list) or not author_list:
         fail("Use a structured author list")
+    if not author_ok(author_list):
+        fail("Invalid author or ORCID")
     authors = []
     for a in author_list:
         if not isinstance(a, dict):
@@ -116,16 +121,20 @@ def metadata(source, fixture=False, final=False):
     if len(running_author) > 45:
         fail("Running author exceeds 45 characters; provide an approved short-name")
     taxonomy = json.loads((ROOT / "assets/editorial-taxonomy.json").read_text(encoding="utf-8"))["keywords"]
-    keys = m.get("keywords")
-    if not isinstance(keys, list) or not keys or any(k not in taxonomy for k in keys):
+    keys = [] if kind == "editorial" else m.get("keywords")
+    if kind != "editorial" and (not isinstance(keys, list) or not keys or any(k not in taxonomy for k in keys)):
         fail("Use controlled keyword IDs")
     doi = str(m.get("doi") or "").strip()
     if doi and not re.fullmatch(r"10\.\d{4,9}/\S+", doi):
         fail("DOI must be a bare DOI")
-    date = str(m.get("date") or "")
-    if date:
-        dt.date.fromisoformat(date)
-    if final and (m.get("draft") is not False or not date or not doi):
+    actual = iso_date(m.get("date"))
+    planned = iso_date(m.get("planned-publication-date"))
+    if "planned-publication-date" in m and (m.get("draft") is not True or not planned):
+        fail("Planned date belongs to private drafts only")
+    if "date" in m and (not actual or m.get("draft") is True):
+        fail("Actual publication date is permitted only for the release candidate")
+    date = str(actual or planned or "")
+    if final and (m.get("draft") is not False or not actual or not doi):
         fail("Final mode requires draft: false, actual date and reserved DOI; editorial approval remains external")
     if final and fixture:
         fail("The regression specimen is never a publication")
@@ -146,10 +155,10 @@ def metadata(source, fixture=False, final=False):
         body = re.sub(r"(?m)^## [^\n]*\{#referencias \.essay-section \.reading-references\}\s*\n\s*::: \{#refs\}\s*\n:::\s*\n", "\n", body)
     qmeta["execute"] = {"enabled": False}
     qmeta["lang"] = lang
-    sip = {"title": title, "short-title": short_title, "abstract": abstract, "authors": authors,
+    sip = {"title": title, "translated-title": m.get("translated-title", ""), "short-title": short_title, "abstract": abstract, "authors": authors,
            "running-author": running_author, "citation-authors": "; ".join(a["citation-name"] for a in authors),
            "lang": lang, "keywords": [taxonomy[k][lang] for k in keys],
-           "genre": GENRES[categories[0]], "date": date, "doi": doi, "preview": not final}
+           "genre": kind.upper(), "date": date, "planned-date": planned is not None, "doi": doi, "preview": not final, "bilingual": m.get("languages") == ["es", "en"]}
     return qmeta, sip, body, pid
 
 
@@ -165,6 +174,28 @@ def validate_pdf(path, sip):
             fail("License must occur once on page one")
         if "How to cite:" not in all_text[-1] or f"pp. 1–{len(pdf)}." not in all_text[-1]:
             fail("Final citation box or page count is incorrect")
+        if sip["genre"] == "EDITORIAL" and len(pdf) > 1:
+            last_body = [line for block in pdf[-1].get_text("dict")["blocks"]
+                         for line in block.get("lines", [])
+                         if line["bbox"][1] > 85 and line["bbox"][3] < 765]
+            citation_at = next((i for i, line in enumerate(last_body)
+                                if any("How to cite:" in sp["text"] for sp in line["spans"])), None)
+            if citation_at is None or citation_at < 2:
+                fail("Editorial citation is isolated on the last page; review native text composition")
+        if sip["date"] and sip["date"] not in all_text[0]:
+            fail("Assigned date is missing on page one")
+        if sip["date"]:
+            citation = all_text[-1].split("How to cite:", 1)[1]
+            if f"({sip['date'][:4]})" not in citation or f"({sip['date']})" in citation:
+                fail("Publication citation must contain the assigned year only")
+        if sip["bilingual"]:
+            full = "\n".join(all_text)
+            if full.count("[Originally written in Spanish.]") != 1 or full.count("How to cite:") != 1:
+                fail("Bilingual Editorial requires both versions and a single citation")
+            citation = " ".join(all_text[-1].split("How to cite:", 1)[1].split())
+            paired_titles = f"{sip['title']} / {sip['translated-title']}."
+            if " ".join(paired_titles.split()) not in citation:
+                fail("Bilingual citation must include both approved titles, original first")
         expected_links = {"https://scienceinperspective.org",
                           "https://creativecommons.org/licenses/by-sa/4.0/"}
         expected_links.update("https://orcid.org/" + a["orcid"] for a in sip["authors"] if a["orcid"])
@@ -236,7 +267,7 @@ def render(source: Path, *, fixture=False, final=False):
             fail("PDF not generated")
         validate_pdf(stage / "index.pdf", sip)
         OUT.mkdir(exist_ok=True)
-        dest = OUT / f"{pid}-{'final' if final else 'preview'}.pdf"
+        dest = OUT / (f"{pid}-{'bilingual' if sip['bilingual'] else 'editorial'}-fixture.pdf" if fixture and sip["genre"] == "EDITORIAL" else f"{pid}-{'final' if final else 'preview'}.pdf")
         shutil.copy2(stage / "index.pdf", dest)
         (OUT / (dest.stem + ".log")).write_text(log, encoding="utf-8")
         print(f"Generated: {dest}")

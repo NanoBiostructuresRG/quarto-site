@@ -1,0 +1,9 @@
+{
+  "publication-id": "SIP-000001",
+  "doi": "10.5281/zenodo.25638121",
+  "pdf-sha256": "b59f049660c63ee315ed74c1668ea2092032b4a529513dbc9d4b14cf47dfd743",
+  "inputs": {
+    "index.qmd": "558be296df819e6eff47dbd343d6d97f630b543a2d4da485a27c464dd846e060"
+  },
+  "validation": "PDF/A-2u veraPDF PASS (required by final renderer)"
+}

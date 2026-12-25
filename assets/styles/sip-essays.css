@@ -63,8 +63,8 @@ body:not(.quarto-dark) #sip-essays-root .essay-reading{--reading-tint:#e7f3ed;--
 #sip-essays-root .reading-head .essay-description{max-width:55ch}
 #sip-essays-root .reading-tools{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:12px;color:var(--sip-secondary);font-size:13px;position:relative;padding-bottom:3px}
 #sip-essays-root .reading-actions{display:flex;gap:8px}
-#sip-essays-root .reading-actions button{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--sip-border);border-radius:50%;background:transparent;cursor:pointer;color:var(--sip-fg)}
-#sip-essays-root .reading-actions button:hover{background:var(--reading-tint)}
+#sip-essays-root .reading-actions button,#sip-essays-root .reading-actions a{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--sip-border);border-radius:50%;background:transparent;cursor:pointer;color:var(--sip-fg)}
+#sip-essays-root .reading-actions button:hover,#sip-essays-root .reading-actions a:hover{background:var(--reading-tint)}
 #sip-essays-root .reading-actions svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;fill:none}
 #sip-essays-root .reading-feedback{position:absolute;right:0;top:100%;font-size:12px;white-space:nowrap}
 #sip-essays-root .reading-layout{max-width:1100px;margin:38px auto 0;display:grid;grid-template-columns:minmax(0,740px) minmax(164px,1fr);gap:clamp(32px,5.4cqw,78px);align-items:start}
@@ -401,3 +401,12 @@ body.sip-continuous-reader #quarto-header { transform: none !important; }
   #sip-essays-root[data-print-essay] .essay-reading:not(.print-active) { display: none !important; }
   #sip-essays-root .sip-reader-next { display: none !important; }
 }
+
+/* Controlled Editorial subtype; no changes to the Essay reading layout. */
+.sip-article-type{display:inline-block;background:#5EE6A8;color:#1E2023;
+  border-radius:2px;padding:3px 8px;font-size:.75rem;font-weight:650;
+  text-transform:uppercase;letter-spacing:.04em;margin-block-end:12px}
+.sip-editorial-archive{display:flex;flex-wrap:wrap;gap:12px;font-size:.8rem;
+  color:var(--sip-secondary);margin-top:12px}
+
+#sip-essays-root .reading-actions a[hidden]{display:none!important}

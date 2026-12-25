@@ -1,6 +1,6 @@
 title: Science in Perspective PDF
 author: Science in Perspective
-version: 1.0.1
+version: 1.0.3
 quarto-required: ">=1.11.9"
 contributes:
   formats:

@@ -1,0 +1,34 @@
+---
+publication-id: SIP-000000
+title: Editorial bilingüe de prueba
+short-title: Editorial bilingüe de prueba
+description: Entrada de regresión no publicable.
+author:
+  - name: Example Author
+    short-name: E. Author
+    citation-name: Author, E.
+lang: es
+languages: [es, en]
+translated-title: Bilingual editorial fixture
+draft: true
+planned-publication-date: 2026-12-25
+categories: [Essays]
+article-type: editorial
+license: CC-BY-SA-4.0
+---
+
+Texto original de prueba. Este texto nunca se publica.
+
+El editor.
+
+:::: {.sip-translation lang="en"}
+
+## Bilingual editorial fixture {#english-version .essay-section}
+
+\[Originally written in Spanish.\]
+
+English translation fixture. This text is never published.
+
+The editor.
+
+::::

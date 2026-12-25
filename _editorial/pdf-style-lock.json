@@ -1,25 +1,28 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.3",
   "r8-sha256": "b7c1744c128976b25706327e9edc591198514d88069e8053320ac16fb9d435fa",
   "sha256": {
     "_editorial/pdf-requirements.txt": "bd7460a5cca6b50840fe5c0043e076ba35d227d5c1db7adbce0b2ac0b32496da",
-    "_editorial/render_pdf.py": "4cc7ce02caa73edd16fda7c0627f80dba04d90e32564c2ef08420ce4eacf980b",
-    "_extensions/sip/_extension.yml": "18aa3fb4174915c219be21f3d8b4847fc39dabdd1361af03f6903e957f3fedce",
+    "_editorial/render_pdf.py": "fab36c3ea916de4573de2458d2d8559c2e6ca7affb9efb557cce27f217d7f455",
+    "_extensions/sip/_extension.yml": "0289b05e74dce6b2b35cd6a7e7d740b88914e1522ef0373abc07a71fb686c055",
     "_extensions/sip/pdf-body.lua": "2f921681adb390ac74b4cc40743716aa57143907fc5288a82377593bc1b55388",
     "_extensions/sip/typst-show.typ": "42cd2bb561d0ee1d1fbc327ab9e32ad49f00e6af7cdd6cd91e1110f22aa3c4f9",
-    "_extensions/sip/typst-template.typ": "7756aa6ab0eaddb5bf1614801021875a57b40dcb7e63be3ae11a0b617f80c113",
+    "_extensions/sip/typst-template.typ": "78ec3a14a12792a9e4a262077f7d78adbb5c2772e43548c38cbeafc923bb3312",
     "assets/fonts/jetbrains-mono/JetBrainsMono-Italic-VariableFont_wght.ttf": "2d8ac6a590c2df8f63ae44807c40cac63bc481d197c4cb91d48f1a0f587fb32e",
     "assets/fonts/jetbrains-mono/JetBrainsMono-VariableFont_wght.ttf": "192a3158a926768d1fa520164f0fb0f40a6ad085435aa854e43eb14cb40d1aab",
     "assets/fonts/limelight/Limelight-Regular.ttf": "f5bf8a9159adfc5b9c756c85d812a4fd1299b8916fefdf39ad4b24ade6d8d0cf",
     "assets/fonts/limelight/OFL.txt": "97c0fe01c66e6c8c41a4f9ac5c58395074f334184e376c10e46085449a1fceb4",
     "assets/fonts/manrope/Manrope-VariableFont_wght.ttf": "0311b1f87521e509b569db20aa9e6774d19faaf7d6ae5837dab4147d2c5891c8",
     "assets/icons/brands/orcid.svg": "00b1305e1747a14002e5ffacb2b76512d64c5b4720a2e8b3cc83729cfc61cdf4",
-    "_editorial/test_pdf.py": "28b17d17071721257a6af55e0adcae7487209c7e4070b15af1a05ccf2c1a732a",
-    "_editorial/PDF-STANDARD.md": "9713ebf3915d25fc814af0d76301915ef0e9feba4f06e26a19ccc131f86510a6",
-    "AGENTS.md": "256eef4eaaa41108293109853c32a5c6ba34679f4eb987a8806f8ff02af8fe7e",
+    "_editorial/test_pdf.py": "63af9844fbcd8687a3fc41b171494188bca18edde19dc4f7ff986030fe0d3eca",
+    "_editorial/PDF-STANDARD.md": "fd8ae500c5aeacbf59d5624e6d157c2aac7355fc5c6e12d3c7d028e1ac1c7067",
+    "AGENTS.md": "3e2ad5d0ee8d11a3c0b4f4ffd62b4fdd5b1daca51d56cba825d4b37b69d0dbc6",
     "_editorial/pdf-tests/references.bib": "18eb251a97445a7d0ddc719b27bbb79bd54b408384f0aeb225754fc8b47b947d",
     "_editorial/pdf-tests/diagram.svg": "abb92498ea27a3844c281184c2f4009b59bbb572b352bd19f97e6b1538eb8eae",
     "_editorial/pdf-tests/index.qmd": "5ab191256b00126a9d022c54e6f43dbac254eaaf0f1c3484192abd6f9ec93c09",
-    "_editorial/pdf-tests/geometry.json": "38b41d8f29319a4059915ec09da2d504f92e7e85ad6ffa75b16dafc12c921b86"
+    "_editorial/pdf-tests/geometry.json": "38b41d8f29319a4059915ec09da2d504f92e7e85ad6ffa75b16dafc12c921b86",
+    "_editorial/article_type.py": "5d084a49372736f7eb25da8d4b7270ca03079ac7129197c1741d5153e44b410a",
+    "_editorial/pdf-tests/editorial/index.qmd": "20899dd968b4f489582fc381d15f7cf69dda2934ac1dd9c1e87711de0cf8354c",
+    "_editorial/pdf-tests/editorial-bilingual/index.qmd": "d3c81efe88bea568500ad56bbe9be4a2698c8977255431550739721fff202104"
   }
 }

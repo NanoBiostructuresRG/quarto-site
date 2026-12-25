@@ -1,4 +1,4 @@
-// SIP PDF Standard 1.0.1 — reference: approved r8. Never redesign per article.
+// SIP PDF Standard 1.0.3 — reference: approved r8. Never redesign per article.
 #let sip-meta = json("sip-meta.json")
 #let carbon = rgb("#1E2023")
 #let slate = rgb("#4A5058")
@@ -13,11 +13,13 @@
 #let sip-article(doc) = {
   set document(title: sip-meta.title, author: sip-meta.authors.map(a => a.name), keywords: sip-meta.keywords)
   set text(font: "Manrope", size: 10.5pt, fill: carbon, lang: sip-meta.lang)
-  set par(justify: false, leading: 7.2pt, spacing: 14.7pt)
+  set par(justify: false, leading: 7.2pt, spacing: if sip-meta.bilingual { 16.6pt } else { 14.7pt })
   show link: set text(fill: green)
   show raw: set text(font: "JetBrains Mono", size: 9pt)
   show heading: set text(weight: 600, size: 13.2pt, fill: carbon)
   show heading: set block(above: 13pt, below: 9pt, sticky: true)
+  show <english-version>: set text(size: 20.5pt, weight: 600, fill: carbon)
+  show <english-version>: it => block(sticky: true)[#v(9pt) #it]
   show figure.caption: set text(size: 9.5pt, fill: slate)
   show bibliography: set text(size: 10pt, fill: slate)
   show bibliography: set par(leading: 7.2pt, spacing: 10pt)
@@ -72,10 +74,17 @@
         }
       }
     ]
-    #v(2pt)
-    #text(size: 8.5pt, fill: slate)[#tr("Fecha de publicación", "Publication date"): #if sip-meta.date == "" { tr("pendiente", "pending") } else { sip-meta.date }]
+    #v(if sip-meta.bilingual { 3pt } else { 2pt })
+    #if sip-meta.genre == "EDITORIAL" {
+      grid(columns: (1fr, auto), align: (left, right),
+        text(size: 8.5pt, fill: slate)[#if sip-meta.planned-date { tr("Fecha de publicación prevista", "Planned publication date") } else { tr("Fecha de publicación", "Publication date") }: #if sip-meta.date == "" { tr("pendiente", "pending") } else { sip-meta.date }],
+        text(size: 8.5pt, weight: 600, link(license-url, "CC BY-SA 4.0")))
+    } else {
+      text(size: 8.5pt, fill: slate)[#if sip-meta.planned-date { tr("Fecha de publicación prevista", "Planned publication date") } else { tr("Fecha de publicación", "Publication date") }: #if sip-meta.date == "" { tr("pendiente", "pending") } else { sip-meta.date }]
+    }
     #v(5pt)
     #rule-line(color: slate)
+    #if sip-meta.genre != "EDITORIAL" [
     #v(12pt)
     #context {
       let summary = [
@@ -106,16 +115,46 @@
     }
     #v(10pt)
     #rule-line(color: slate)
+    ]
   ]
-  v(9pt)
-  doc
-  v(19pt)
-  block(breakable: false, width: 100%, stroke: .6pt + slate, inset: 12pt)[
+  v(if sip-meta.bilingual { 11.5pt } else { 9pt })
+  let citation-box = block(breakable: false, width: 100%, stroke: .6pt + slate, inset: 12pt)[
     #set text(size: 10pt)
     #text(weight: 600)[How to cite:] #h(3pt)
     #sip-meta.citation-authors
     #if sip-meta.date == "" { [ (#tr("sin fecha", "n.d.")). ] } else { [ (#sip-meta.date.slice(0, 4)). ] }
-    #sip-meta.title. #emph[Science in Perspective], pp. 1–#context counter(page).final().first().
+    #(sip-meta.title + if sip-meta.bilingual { " / " + sip-meta.translated-title } else { "" }). #emph[Science in Perspective], pp. 1–#context counter(page).final().first().
     #if sip-meta.doi != "" { link("https://doi.org/" + sip-meta.doi) } else { [#tr("DOI pendiente", "DOI pending").] }
   ]
+  if sip-meta.genre == "EDITORIAL" {
+    // Preserve emphasis despite Manrope's lack of an italic face.
+    show emph: it => box(skew(ax: -12deg, it.body))
+    // Keep the final two paragraphs (or the complete shorter body) and citation
+    // together when they fit. Do not shrink text or change page geometry.
+    context {
+      let tail = doc
+      let prefix = []
+      if doc.has("children") {
+        let breaks = doc.children.enumerate().filter(pair => pair.last().func() == parbreak)
+        if breaks.len() >= 2 {
+          let n = breaks.at(-2).first()
+          prefix = doc.children.slice(0, n + 1).join()
+          tail = doc.children.slice(n + 1).join()
+        }
+      }
+      let ending = [#tail #v(if sip-meta.bilingual { 23pt } else { 19pt }) #citation-box]
+      if measure(ending, width: 158mm).height <= 242.8mm {
+        prefix
+        block(breakable: false, width: 100%, ending)
+      } else {
+        doc
+        v(if sip-meta.bilingual { 23pt } else { 19pt })
+        citation-box
+      }
+    }
+  } else {
+    doc
+    v(19pt)
+    citation-box
+  }
 }

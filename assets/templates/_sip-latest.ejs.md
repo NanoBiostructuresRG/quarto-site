@@ -15,7 +15,9 @@ const titleParts = title => {
  for(let i=1;i<words.length;i++){const l=words.slice(0,i).join(' '),r=words.slice(i).join(' '),score=Math.abs(l.length-r.length);if(score<dist){best=i;dist=score}}
  return [words.slice(0,best).join(' '),words.slice(best,-1),words[words.length-1]];
 };
-const entries=items.slice(0,3);
+const inaugural = i => i["article-type"]==="editorial" && (i.draft===true || String(i.draft).toLowerCase()==="true" || /(?:^|\/)posts\/drafts\//.test(String(i.path || "").replace(/\\/g,"/")));
+const ordered = [...items].sort((a,b)=>Number(inaugural(b))-Number(inaugural(a)));
+const entries=ordered.slice(0,3);
 %>
 <div class="exhibit-list">
 <% if (!entries.length) { %><p class="sip-empty">New articles will appear here.</p><% } %>
@@ -26,7 +28,7 @@ const entries=items.slice(0,3);
   <img class="exhibit-art" data-mode="dark" src="assets/images/exhibit-<%= kind %>-dark.webp" width="1152" height="504" alt="" loading="lazy" decoding="async">
  </div>
  <div class="exhibit-copy">
- <% if(valid.includes(c)){ %><a class="sip-publication-category" href="<%= c.toLowerCase() %>.html"><%= c %></a><% }else{ %><span class="sip-publication-category"><%= c %></span><% } %>
+ <% if(valid.includes(c)){ %><a class="sip-publication-category" href="<%= c.toLowerCase() %>.html"><%= item["article-type"]==="editorial"?"Editorial":c %></a><% }else{ %><span class="sip-publication-category"><%= c %></span><% } %>
  <h3 class="listing-title"><a href="<%= item.path %>"><% if(t[0]){ %><span class="sip-title-line"><%= t[0] %></span> <% } %><% if(t[1].length){ %><%= t[1].join(' ') %> <% } %><span class="sip-signature"><%= t[2] %></span></a></h3>
  <% if(excerpt(item.description)){ %><p><%= excerpt(item.description) %></p><% } %>
  </div>

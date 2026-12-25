@@ -88,7 +88,7 @@
   // or data-sip-cover-light/data-sip-cover-dark URL attributes. Only the
   // default artwork uses the pre-approved conceptual visuals.
   function cover(node,url) {
-    if(node.querySelector(':scope > .essay-cover'))return;
+    if(node.querySelector(':scope > .essay-cover') || node.querySelector('.sip-article-type'))return;
     const fig=document.createElement('figure');fig.className='essay-cover';
     const group=url.pathname.includes('/la-existencia-objetiva/')?'existence':'research';
     for(const mode of ['light','dark']){
@@ -179,10 +179,8 @@
     const time=node.querySelector('[data-sip-original-id="read-time"]');
     if(time)time.textContent=Math.max(1,Math.ceil(words/220))+((node.getAttribute('lang')||'en').startsWith('es')?' min de lectura':' min read');
     if(toc)toc.open=root.clientWidth>900;
-    node.querySelector('[data-sip-original-id="print-essay"]')?.addEventListener('click',()=>{
-      root.dataset.printEssay='true';node.classList.add('print-active');
-      window.print();delete root.dataset.printEssay;node.classList.remove('print-active');
-    });
+    // Never substitute browser HTML printing for the official editorial PDF.
+    node.querySelector('[data-sip-original-id="print-essay"]')?.remove();
     node.querySelector('[data-sip-original-id="share-essay"]')?.addEventListener('click',async()=>{
       const feedback=node.querySelector('[data-sip-original-id="share-feedback"]');
       const u=new URL(record.url);u.search='';u.hash='';

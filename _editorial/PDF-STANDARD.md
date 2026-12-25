@@ -1,6 +1,6 @@
-# Science in Perspective — PDF editorial standard v1.0.1
+# Science in Perspective — PDF editorial standard v1.0.3
 
-Status: implementation candidate of the explicitly approved visual prototype r8.
+Status: r8 visual standard approved, including v1.0.1 logo addendum; v1.0.2 editorial variant approved; v1.0.3 bilingual/date variant pending visual validation.
 Authority: Science-in-Perspective-PDF-Prototype-r8.pdf (2026-12-25), SHA-256
 `b7c1744c128976b25706327e9edc591198514d88069e8053320ac16fb9d435fa`.
 Keep the original approved PDF in the private editorial archive. The new
@@ -15,6 +15,43 @@ element, header, page geometry or manuscript content changes. The existing
 text geometry baseline remains unchanged; regression additionally verifies
 the square’s color, size and alignment on every page.
 
+## Addendum 2 (v1.0.2) — 2026-12-25
+
+Editorial is a controlled article type within Essays, not a new section.
+At the editor's instruction it has no summary, keywords or mandatory cover.
+The mint badge reads EDITORIAL; the first page retains the date and author
+with the existing license label aligned to the right of the date, then one
+rule separating metadata from body. No invented content or empty summary
+box. Keep the last two body paragraphs with the citation box when they fit;
+block an isolated citation page. Manrope lacks an italic face; for Editorial
+only its emphasis is rendered with a synthetic 12-degree slant, without
+changing the body face or size. All other visual elements, fonts, footer and pagination are unchanged.
+The v1.0.1 regression geometry must still pass without change.
+
+## Addendum 3 (v1.0.3) — 2026-12-25
+
+A bilingual Editorial may contain the complete Spanish original followed by
+its English translation inside the same document. The English title is a
+native section heading using the approved 20.5 pt title typography, followed by the literal note
+[Originally written in Spanish.]; its fenced block carries lang="en".
+There is one publication ID, DOI, date, license, continuous page numbering
+and citation box at the end. No duplicated author block or abstract.
+The bilingual citation gives both approved titles, original first,
+separated by " / ", followed by the journal name, page range and DOI.
+All article titles and running titles follow sentence case in Spanish and
+English, preserving proper names, acronyms and scientific nomenclature.
+Do not automatically change approved titles. The same exact titles are
+used for the web, PDF, citation and archival metadata.
+The private proof may show a specifically assigned planned date under the
+author and in the provisional citation; its header identifies it as planned,
+and the unpublished proof mark remains. At release date becomes the actual
+publication date; the planned field is removed. The full ISO date is shown
+under the author; the citation includes only the year. The bilingual variant
+uses 16.6 pt paragraph spacing, an extra 9 pt above the English title, 3 pt
+above the date, 11.5 pt after the metadata rule and 23 pt before the citation.
+The 10.5 pt body and 7.2 pt leading remain intact; other styles and the
+original geometry baseline remain unchanged.
+
 ## Fixed visual contract
 
 - A4 portrait; 26 mm left and right; body bottom 25 mm. White ground;
@@ -27,7 +64,7 @@ the square’s color, size and alignment on every page.
   to the text baseline, no border or rounding. Fonts are local.
 - First page: masthead 10 pt semibold, mint square, linked site URL 8.8 pt.
   Thin horizontal rule followed by linked DOI (or clear pending status).
-  Mint genre marker ESSAY/FEATURE/GUIDE above the title only. Title
+  Mint genre marker ESSAY/FEATURE/GUIDE/EDITORIAL above the title only. Title
   20.5 pt semibold, no subtitle. Author 10.5 pt, vector superscript ORCID
   hyperlink, publication date underneath.
 - Front matter: rules delimit summary; 3:1 columns with 18 pt gutter;
@@ -69,7 +106,7 @@ resources only; the legacy HTML manuscript needs a checked conversion
 to native Quarto before PDF production. Unsupported raw markup fails;
 there is no silent omission.
 
-In addition to existing editorial YAML supply `abstract` (not
+Except for Editorial, supply `abstract` (not
 `description`), `short-title`, and `author[].short-name`,
 `author[].citation-name` (surname, initials). These are explicit
 editorial metadata, not guessed by a model. The centralized taxonomy
@@ -86,7 +123,8 @@ nonpublication specimen and compares page count, text and geometry
 against the frozen regression baseline, with 0.35 pt tolerance.
 It checks embedded fonts, citation, figure, table, page marks and links.
 A design change requires explicit editor approval, a new standard version,
-review of the visual specimen, and a new lock and regression baseline.
+review of the visual specimen, and a new lock. Preserve unaffected regression
+baselines; change a baseline only for an explicitly authorized geometry change.
 Do not regenerate the lock or golden file to silence a failed test.
 
 The output targets PDF/A-2u and declares that standard in its metadata;
@@ -105,5 +143,5 @@ The approved r8 is the visual authority; flowing Typst output can wrap
 lines differently from ReportLab. The synthetic specimen is the
 regression reference for this specific implementation, not a new
 editorial design. Keep the fonts, PDF tools and versions preserved with
-the tagged Git revision. The lock detects accidental changes; it is not
+the approved Git revision. The lock detects accidental changes; it is not
 a security boundary against someone deliberately editing both code and lock.

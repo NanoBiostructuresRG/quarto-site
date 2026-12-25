@@ -36,6 +36,57 @@ class EditorialContract(unittest.TestCase):
         with contextlib.redirect_stdout(StringIO()), contextlib.redirect_stderr(StringIO()):
             return validate.main()
 
+    def test_planned_date_private(self):
+        self.write(**{"planned-publication-date":"2026-12-25"})
+        self.assertEqual(self.run_validator(), 0)
+
+    def test_planned_date_not_publication_date(self):
+        self.write("2026/fixture", draft=False, date="2026-12-25", image="cover.webp",
+                   **{"image-alt":"Fixture", "planned-publication-date":"2026-12-25"})
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_invalid_planned_date(self):
+        self.write(**{"planned-publication-date":"2026-02-30"})
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_bilingual_editorial_structure_required(self):
+        self.write(**{"article-type":"editorial", "keywords":[],
+                      "languages":["es","en"], "translated-title":"English fixture"})
+        self.assertEqual(self.run_validator(), 1)
+        path = validate.POSTS / "drafts/fixture/index.qmd"
+        path.write_text(path.read_text(encoding="utf-8") +
+            '\n:::: {.sip-translation lang="en"}\n\n'
+            '## English fixture {#english-version .essay-section}\n\n'
+            '\\[Originally written in Spanish.\\]\n\nEnglish body.\n\n::::\n', encoding="utf-8")
+        self.assertEqual(self.run_validator(), 0)
+
+    def test_editorial_draft(self):
+        self.write(**{"article-type":"editorial", "keywords":[]})
+        self.assertEqual(self.run_validator(), 0)
+
+    def test_editorial_published_without_cover(self):
+        self.write("2026/fixture", **{"article-type":"editorial", "keywords":[],
+                   "draft":False, "date":"2026-12-25"})
+        self.assertEqual(self.run_validator(), 0)
+
+    def test_editorial_with_keywords_rejected(self):
+        self.write(**{"article-type":"editorial"})
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_editorial_wrong_section_rejected(self):
+        self.write(**{"article-type":"editorial", "categories":["Features"], "keywords":[]})
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_duplicate_doi(self):
+        self.write(doi="10.5281/zenodo.1234567")
+        self.write("drafts/other", doi="10.5281/zenodo.1234567",
+                   **{"publication-id":"SIP-000002"})
+        self.assertEqual(self.run_validator(), 1)
+
+    def test_regular_published_without_cover_rejected(self):
+        self.write("2026/fixture", draft=False, date="2026-12-25")
+        self.assertEqual(self.run_validator(), 1)
+
     def test_valid_draft(self):
         self.write()
         self.assertEqual(self.run_validator(), 0)

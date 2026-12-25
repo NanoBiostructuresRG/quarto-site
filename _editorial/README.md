@@ -72,3 +72,13 @@ native article metadata, local rendering, verification and preservation.
 The PDF format is independent of the website build. Use
 `python _editorial/test_pdf.py` before production and
 `python _editorial/render_pdf.py posts/drafts/<slug>/index.qmd` for a proof.
+
+## Word submission and editorial production
+
+Follow [EDITORIAL-WORKFLOW.md](EDITORIAL-WORKFLOW.md) for the reproducible
+local process from DOCX intake to private proof, final PDF/A validation and
+manual deposition. [METADATA.md](METADATA.md) defines the canonical YAML.
+Editorial is a controlled article type within Essays (no new navigation
+section), with no abstract, keywords or mandatory image. Its source and
+audit stay in ignored `_intake/`. No private manuscript is part of the
+production code or tests.

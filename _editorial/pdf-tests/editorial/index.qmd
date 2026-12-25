@@ -1,0 +1,17 @@
+---
+publication-id: SIP-000000
+title: Editorial fixture
+short-title: Editorial fixture
+description: Nonpublication regression input.
+author:
+  - name: Example Author
+    short-name: E. Author
+    citation-name: Author, E.
+lang: en
+draft: true
+categories: [Essays]
+article-type: editorial
+license: CC-BY-SA-4.0
+---
+
+Editorial fixture body. This is a nonpublication technical specimen.

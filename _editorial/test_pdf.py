@@ -1,4 +1,4 @@
-"""Regression check for SIP PDF v1.0.1 (run before accepting style changes)."""
+"""Regression check for SIP PDF v1.0.3 (run before accepting style changes)."""
 from pathlib import Path
 import json
 import hashlib
@@ -55,6 +55,25 @@ def main():
             assert abs(square.y1 - logo["origin"][1]) < .05
             for f in page.get_fonts():
                 assert doc.extract_font(f[0])[3], f"Unembedded font: {f[3]}"
+    editorial = render(ROOT / "_editorial/pdf-tests/editorial/index.qmd", fixture=True)
+    with fitz.open(editorial) as doc:
+        full = "\n".join(page.get_text() for page in doc)
+        assert "EDITORIAL" in full and "Resumen" not in full and "Palabras clave" not in full
+        assert full.count("CC BY-SA 4.0") == 1 and "Editorial fixture body" in full
+        assert "How to cite:" in full
+    bilingual = render(ROOT / "_editorial/pdf-tests/editorial-bilingual/index.qmd", fixture=True)
+    with fitz.open(bilingual) as doc:
+        full = "\n".join(page.get_text() for page in doc)
+        assert "Fecha de publicación prevista: 2026-12-25" in full
+        assert "(2026)" in full and "(2026-12-25)" not in full
+        assert full.count("[Originally written in Spanish.]") == 1
+        assert full.count("How to cite:") == 1
+        citation = " ".join(full.split("How to cite:", 1)[1].split())
+        assert "Editorial bilingüe de prueba / Bilingual editorial fixture." in citation
+        assert "Bilingual editorial fixture" in full and "Texto original de prueba." in full
+        assert full.count("CC BY-SA 4.0") == 1
+    print("PASS: bilingual Editorial, one citation with both titles, full planned date in header and year only in citation.")
+    print("PASS: Editorial variant without summary or keywords; date and license retained.")
     print("PASS: frozen style, geometry, typography, native citations, figure, table, links, pagination embedded fonts and exact SP + mint footer logo on every page.")
 
 if __name__ == "__main__":

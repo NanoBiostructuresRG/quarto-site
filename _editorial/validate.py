@@ -5,6 +5,8 @@ import json
 import re
 import sys
 
+from article_type import resolve_type, check_language_package
+
 try:
     import yaml
 except ImportError:
@@ -97,6 +99,7 @@ def main():
         sys.exit(f"Editorial taxonomy error: {exc}")
 
     records = {}
+    dois = {}
     for path in sorted(POSTS.rglob("*.qmd")):
         rel = path.relative_to(POSTS)
         def err(message):
@@ -130,13 +133,28 @@ def main():
             "{.essay-reading}" not in body or "{.sip-metadata-head}" not in body
         ):
             err("Essays must use the continuous essay template")
+        try:
+            editorial = resolve_type(meta) == "editorial"
+            check_language_package(meta, body)
+        except ValueError as exc:
+            err(str(exc))
+            editorial = False
         keys = meta.get("keywords")
-        if not strings(keys) or not keys or len(set(keys)) != len(keys) or any(k not in vocab for k in keys):
+        if editorial:
+            if keys not in (None, []):
+                err("Editorials have no keywords")
+        elif not strings(keys) or not keys or len(set(keys)) != len(keys) or any(k not in vocab for k in keys):
             err("keywords must contain unique controlled IDs from editorial-taxonomy.json")
         elif isinstance(cats, list) and "Essays" in cats and len(keys) > 3:
             err("Essays allows a maximum of three keywords")
         if "doi" in meta and (not isinstance(meta["doi"], str) or not DOI.fullmatch(meta["doi"])):
             err("doi must be a bare DOI (10.<prefix>/<suffix>), not a URL")
+        elif "doi" in meta:
+            doi_key = meta["doi"].casefold()
+            if doi_key in dois:
+                err(f"duplicate DOI (already used by {dois[doi_key]})")
+            else:
+                dois[doi_key] = rel
         if "version" in meta and (type(meta["version"]) is not int or meta["version"] < 1):
             err("version must be a positive integer when assigned")
         citation = meta.get("citation")
@@ -154,6 +172,9 @@ def main():
         is_draft = meta.get("draft") is True
         published = iso_date(meta.get("date"))
         modified = iso_date(meta.get("date-modified"))
+        planned = iso_date(meta.get("planned-publication-date"))
+        if "planned-publication-date" in meta and (not is_draft or not planned):
+            err("planned-publication-date is an ISO date for private drafts only; replace with actual date on release")
         if is_draft:
             if rel.parts[0] != "drafts" or "date" in meta or "date-modified" in meta:
                 err("unpublished drafts belong in posts/drafts and have no publication/modification date")
@@ -161,7 +182,7 @@ def main():
             err("published article requires date matching its permanent year directory")
         if "date-modified" in meta and (not modified or not published or modified < published):
             err("date-modified must be ISO date >= date")
-        if not is_draft and not meta.get("image"):
+        if not is_draft and not editorial and not meta.get("image"):
             err("published entry requires an editorial cover image")
         for field in ("image", "image-dark", "bibliography"):
             if field not in meta:

@@ -1,0 +1,87 @@
+---
+publication-id: SIP-000001
+title: Una voz entre miles de millones
+description: Editorial inaugural de Science in Perspective.
+short-title: Una voz entre miles de millones
+author:
+- name: Flavio F. Contreras-Torres
+  short-name: F.F. Contreras-Torres
+  citation-name: Contreras-Torres, F. F.
+  orcid: 0000-0003-2375-131X
+lang: es
+languages: [es, en]
+translated-title: A voice among billions
+categories:
+- Essays
+article-type: editorial
+license: CC-BY-SA-4.0
+doi: 10.5281/zenodo.25638121
+draft: false
+date: 2026-12-25
+version: 1
+page-layout: custom
+title-block-style: none
+title-block-banner: false
+toc: false
+anchor-sections: false
+execute:
+  enabled: false
+---
+
+:::::::: {#sip-essays-root}
+
+::::::: {.essay-reading}
+
+::: {.sip-metadata-head}
+:::
+
+:::::: {.reading-layout}
+
+::: {.sip-metadata-toc}
+:::
+
+::::: {.reading-body role="article" aria-label="Cuerpo del ensayo"}
+
+Hoy somos parte del exceso de ruido. Ruido en una época informática y de inteligencia artificial. Canales de difusión, mareas de tuits, conocimiento repetido y reinterpretado hasta perder su origen. La Torre de Babel moderna queriendo ser el eje de la democratización del conocimiento. La información queriendo ser un pretexto para acumular. Vistas y *likes* en los influencers; artículos y citas académicas en los hiperprofílicos. El conocimiento es líquido al circular sin asentarse.
+
+¿Quien es dueño del conocimiento, si el saber es un patrimonio cultural de la humanidad? Si es de todos, todos podemos difundirlo, es lo natural. Pero hoy hay más prisa que antes. Y aunque la intención puede ser buena, también lleva el riesgo de convertirnos en algo que no fuimos y para lo que no estábamos preparados. Quizá, deberíamos navegar a contracorriente y bajar aquel ruido de otra manera. Tal vez baste con callar a tiempo, y poder elegir en silencio. Porque para elegir debemos conocer, y eso es también libertad. Somos dueños de lo que callamos y esclavos de lo que decimos.
+
+*Science in Perspective* es un proyecto individual que nace con esta intención. Hablamos menos y respondemos por lo dicho. Por eso, es de naturaleza no lucrativa para pensar con independencia y dejar registro de lo pensado. Ayeres atrás crecimos entre toneladas de libros y recorridos bibliotecarios. Juntamos copias de hojas selectas, y aprendiendo a ordenar la información creamos un repositorio individual y silencioso. Hoy es el momento de devolver lo aprendido con una plataforma digital para que llegue quienes quieran leerla, dudar y responder.
+
+De los blogs, de los cuales hemos aprendido mucho y apreciamos enormemente, tomamos esa voz personal. De las revistas académicas adoptamos la formalidad en la trazabilidad, la documentación, la continuidad y la preservación. Del código abierto heredamos la filosofía de compartir. Por eso *Science in Perspective* se publica con licencia CC-BY-SA 4.0 para que sus contenidos se puedan compartir, usar, modificar y mejorar, Porque creemos en la ciencia y en el código libres, y sobre todo en que todo método debe poder ponerse a prueba.
+
+Hoy lanzamos la página oficial de *Science in Perspective* (scienceinperspective.org) junto con esta editorial. El 2027 será su año de estreno. Los trabajos siguientes serán ensayos y memorias personales, explicaciones de cómo se llega al saber y las guías para lograrlo. Queremos ser un intérprete que no renuncia a la evidencia. Nuestro propósito es mirar el conocimiento desde varias perspectivas, abrir más ángulos desde los cuales puedan escucharse la voz y las letras libres.
+
+El editor.
+
+:::: {.sip-translation lang="en"}
+
+## A voice among billions {#english-version .essay-section}
+
+\[Originally written in Spanish.\]
+
+Today we are part of the excess noise. Noise in an age of computing and artificial intelligence. Channels of dissemination, tidal waves of tweets, knowledge repeated and reinterpreted until its origin is lost. The modern Tower of Babel seeking to be at the heart of the democratization of knowledge. Information seeking to become a pretext for accumulation. Views and *likes* among influencers; articles and academic citations among the hyperprolific. Knowledge is liquid as it circulates without settling.
+
+Who owns knowledge, if learning is part of humanity's cultural heritage? If it belongs to everyone, then everyone can disseminate it; that is only natural. But today we are in more of a hurry than before. And although the intention may be good, it also carries the risk of becoming something we were not and for which we were unprepared. Perhaps we should go against the current and quiet that noise in a different way. Perhaps it is enough to know when to remain silent, and to be able to choose in silence. For to choose, we must know, and that, too, is freedom. We are masters of what we leave unsaid and slaves to what we say.
+
+*Science in Perspective* is an individual project born of this intention. We say less and take responsibility for what we say. It is therefore a nonprofit endeavor, so that we can think independently and leave a record of our thinking. In days gone by, we grew up among mountains of books and countless trips to libraries. We gathered copies of selected pages and, by learning to organize information, built a personal, quiet repository. Now is the time to give back what we have learned through a digital platform that can reach those who wish to read it, question it, and respond.
+
+From blogs, from which we have learned so much and which we greatly appreciate, we take that personal voice. From academic journals we adopt the formal practices of traceability, documentation, continuity, and preservation. From open source we inherit the philosophy of sharing. That is why *Science in Perspective* is published under the CC-BY-SA 4.0 license, so that its contents can be shared, used, modified, and improved. Because we believe in free science and free code, and above all in the idea that every method must be open to testing.
+
+Today we launch the official website of *Science in Perspective* (scienceinperspective.org) together with this editorial. 2027 will be its inaugural year. The pieces to follow will be essays and personal recollections, explanations of how we arrive at knowledge, and guides to doing so. We want to be an interpreter that does not forsake evidence. Our purpose is to look at knowledge from several perspectives, to open up more angles from which the free voice and the free written word can be heard.
+
+The editor.
+
+::::
+
+:::::
+
+::::::
+
+```{=html}
+<script defer src="../../../assets/scripts/sip-essays.js"></script>
+```
+
+:::::::
+
+::::::::

@@ -1,0 +1,19 @@
+# Copy outside the repo; fill with reviewed metadata. No date or draft flag.
+publication-id: SIP-000000 # Replace with unused ID.
+title: "Approved title"
+description: "Approved short listing description"
+short-title: "Approved running title"
+author:
+  - name: "Approved name"
+    short-name: "A. Surname"
+    citation-name: "Surname, A."
+    # orcid: "Verified bare identifier"
+lang: es
+categories: [Essays]
+article-type: essay # editorial, essay, feature or guide; match category.
+license: CC-BY-SA-4.0
+# For Editorial, omit both abstract and keywords.
+abstract: "Approved abstract"
+keywords: [epistemology]
+# doi: "Reserved bare DOI"
+# version: 1

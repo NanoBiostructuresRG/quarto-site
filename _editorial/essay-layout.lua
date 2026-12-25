@@ -21,6 +21,7 @@ function Pandoc(doc)
   local meta=doc.meta
   local lang=text(meta.lang)=="es" and "es" or "en"
   local es=lang=="es"
+  local editorial=text(meta["article-type"])=="editorial"
   local title=text(meta.title)
   local primary,secondary=title:match("^([^:]+:)%s+(.+)$")
   local heading=primary and ('<span class="title-primary">'..escape(primary)..'</span> <span class="title-secondary">'..signed(secondary)..'</span>') or signed(title)
@@ -43,19 +44,40 @@ function Pandoc(doc)
     if dark=="" then dark=text(meta.image) end
     cover='<figure class="essay-cover"><img class="cover-light" src="'..escape(meta.image)..'" alt="'..escape(meta["image-alt"])..'" width="1152" height="504" loading="lazy" decoding="async"><img class="cover-dark" src="'..escape(dark)..'" alt="'..escape(meta["image-alt"])..'" width="1152" height="504" loading="lazy" decoding="async"></figure>'
   end
+  local badge=editorial and '<span class="sip-article-type">Editorial</span>' or ""
+  local keywords=(not editorial) and ('<nav class="essay-keywords" aria-label="'..(es and "Palabras clave seleccionadas" or "Selected keywords")..'">'..table.concat(tags)..'</nav>') or ""
+  local archive=""
+  if editorial then
+    local doi=text(meta.doi)
+    local date=text(meta.date)
+    local planned=text(meta["planned-publication-date"])
+    local isplanned=date=="" and planned~=""
+    if isplanned then date=planned end
+    if doi~="" then archive=archive..'<a href="https://doi.org/'..escape(doi)..'">DOI: '..escape(doi)..'</a> ' end
+    if date~="" then
+      local date_label=isplanned and (es and "Publicación prevista: " or "Planned publication: ") or (es and "Publicado: " or "Published: ")
+      archive=archive..'<span>'..date_label..'<time datetime="'..escape(date)..'">'..escape(date)..'</time></span> '
+    end
+    if text(meta["translated-title"])~="" then
+      archive=archive..'<a href="#english-version" lang="en">Read in English</a> '
+    end
+    archive='<div class="sip-editorial-archive">'..archive..'<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div>'
+  end
   local head=cover..[[
 <div class="reading-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
 <header class="reading-head">
 <div class="reading-heading">
+]]..badge..[[
 <h1>]]..heading..[[</h1>
-<nav class="essay-keywords" aria-label="]]..(es and "Palabras clave seleccionadas" or "Selected keywords")..'">'..table.concat(tags)..[[</nav>
+]]..keywords..[[
 <div class="reading-byline">]]..table.concat(authors," ")..[[</div>
+]]..archive..[[
 </div>
 <div class="reading-tools">
 <span id="read-time" aria-label="]]..(es and "Tiempo estimado de lectura" or "Estimated reading time")..[["></span>
 <div class="reading-actions">
 <button type="button" id="share-essay" aria-label="]]..(es and "Copiar enlace" or "Copy link")..[[" title="]]..(es and "Copiar enlace" or "Copy link")..[["><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4l-1.8 1.8m2.6 4.8a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.8-1.8"></path></svg></button>
-<button type="button" id="print-essay" aria-label="]]..(es and "Imprimir o guardar como PDF" or "Print or save as PDF")..[[" title="]]..(es and "Imprimir o guardar como PDF" or "Print or save as PDF")..[["><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4V9h16v8h-3M7 14h10v7H7zm9-2h1"></path></svg></button>
+<a id="article-pdf" data-sip-pdf="true" hidden target="_blank" rel="noopener" aria-label="]]..(es and "Abrir PDF editorial" or "Open editorial PDF")..[[" title="]]..(es and "Abrir PDF editorial" or "Open editorial PDF")..[["><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v6h5M10 14h6M10 17h6"></path></svg></a>
 </div>
 <span class="reading-feedback" id="share-feedback" role="status"></span>
 </div>
@@ -67,6 +89,7 @@ function Pandoc(doc)
     end
   end})
   local nav='<details class="reading-toc" id="reading-toc" open><summary>'..(es and "En este artículo" or "In this article")..'</summary><nav aria-label="'..(es and "Contenido del ensayo" or "Essay contents")..'">'..table.concat(toc)..'</nav></details>'
+  if editorial and #toc==0 then nav="" end
   return doc:walk({Div=function(el)
     if has_class(el,"sip-metadata-head") then return pandoc.RawBlock("html",head) end
     if has_class(el,"sip-metadata-toc") then return pandoc.RawBlock("html",nav) end
