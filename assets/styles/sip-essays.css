@@ -410,3 +410,9 @@ body.sip-continuous-reader #quarto-header { transform: none !important; }
   color:var(--sip-secondary);margin-top:12px}
 
 #sip-essays-root .reading-actions a[hidden]{display:none!important}
+
+/* Suppress redundant Quarto reuse section in SIP articles. */
+body:has(#sip-essays-root .essay-reading) #quarto-appendix > #quarto-reuse,
+body:has(#sip-essays-root .essay-reading) #quarto-appendix:has(> #quarto-reuse:only-child) {
+  display: none;
+}
